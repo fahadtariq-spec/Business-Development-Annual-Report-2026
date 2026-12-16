@@ -1,0 +1,12 @@
+{
+  "name": "mystic-bd-annual-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mystic Advertising BD Annual Report 2026: static report plus live-data API functions",
+  "scripts": {
+    "build": "node build.js",
+    "build:board": "node build.js --board",
+    "test": "node test/api.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

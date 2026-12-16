@@ -35,8 +35,8 @@ button.ghost{background:transparent;border:1px solid var(--blue);color:var(--blu
 .gs input{flex:1;min-width:0;padding:11px 14px;font-size:15px;border:2px solid transparent;border-radius:10px;background:#fff;color:#00255b;font-family:inherit}
 .gs input:focus{outline:0;border-color:var(--green)}
 .eg{font-size:12px;color:#9fb6d3;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.eg a{color:#c5d6ea;margin-left:10px;text-decoration:none;border-bottom:1px dotted #6f8db4}.eg a:hover{color:#fff}
-.grp{display:flex;gap:8px;padding:8px 24px 10px;background:var(--navy2);overflow-x:auto;max-width:none;scrollbar-width:none}
-.grp::-webkit-scrollbar,nav::-webkit-scrollbar{display:none}
+.grp{display:flex;gap:8px;padding:8px 24px 10px;background:var(--navy2);flex-wrap:wrap;max-width:none}
+.wrap,.tw{scrollbar-width:thin;scrollbar-color:#8aa0bf #e9eef5}.wrap::-webkit-scrollbar,.tw::-webkit-scrollbar{height:12px;width:12px}.wrap::-webkit-scrollbar-thumb,.tw::-webkit-scrollbar-thumb{background:#8aa0bf;border-radius:8px;border:2px solid #e9eef5}.wrap::-webkit-scrollbar-track,.tw::-webkit-scrollbar-track{background:#e9eef5}
 .grp a{display:flex;gap:10px;align-items:center;color:#9fb6d3;text-decoration:none;padding:8px 16px;border-radius:10px;border:1px solid #1b3a72;min-width:230px;transition:.15s}
 .grp a b{display:block;font-size:14px;color:#c5d6ea}.grp a small{display:block;font-size:11px;font-weight:400;color:#7f9bbd}
 .grp a:hover{border-color:#2f5ba3}
@@ -45,7 +45,7 @@ button.ghost{background:transparent;border:1px solid var(--blue);color:var(--blu
 .grp a.on.g-dept{box-shadow:inset 0 -3px 0 var(--blue)}.grp a.on.g-dept .gn{background:var(--blue);color:#fff}
 .grp a.on.g-fahad{box-shadow:inset 0 -3px 0 var(--green)}.grp a.on.g-fahad .gn{background:var(--green);color:#00255b}
 .grp a.on.g-data{box-shadow:inset 0 -3px 0 var(--amber)}.grp a.on.g-data .gn{background:var(--amber);color:#00255b}
-nav{display:flex;gap:2px;padding:0 24px;overflow-x:auto;background:var(--navy);scrollbar-width:none}
+nav{display:flex;flex-wrap:wrap;gap:0 2px;padding:0 24px;background:var(--navy)}
 nav a{color:#c5d6ea;text-decoration:none;padding:11px 13px;font-size:13.5px;white-space:nowrap;border-bottom:3px solid transparent;font-weight:500}
 nav a:hover{color:#fff}
 nav a.on{color:#fff;border-bottom-color:var(--green);font-weight:700}

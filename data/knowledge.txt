@@ -21,6 +21,7 @@ Lead source and conversion	Covered	CRM leads
 Conversion rate (win rate)	Covered	Win rates
 Average deal value	Added	This page
 New clients and lead conversion	Added	This page
+Upselling and new business segregation	Added	This page
 Quarterly view	Added	This page
 Receivables ageing	Added	This page
 Client concentration and repeat clients	Added	This page
@@ -77,6 +78,95 @@ Lulu Group	(blank)	(blank)	Open	0	0
 Consulate of the Republic of Rwanda	Abdullah Reference	(blank)	Open	0	0
 
 Name matching only; leads and deals are not linked in CRM. The last column is lost or open money on the same account. Fix: convert leads in Zoho CRM so the lead and its deal are linked.
+
+Upselling and new business, segregated
+
+CRM deal type: New business, Existing: Upselling, Existing: Retainer. 7 won deals (AED 44,499) and 4 lost deals have no type in CRM; this report counts them as new business, as the rows below do.
+
+CRM DEAL TYPE	WON DEALS	WON, AED	% OF WON AED	AVERAGE WON, AED	LOST DEALS	LOST, AED	WIN RATE	OPEN DEALS	OPEN, AED
+New business	40	194,586	7.9%	4,865	97	1,139,578	29%	30	1,119,022
+Upselling (existing client)	178	989,931	40.0%	5,561	57	517,362	76%	17	312,617
+Retainer (existing client)	265	1,290,935	52.1%	4,871	2	13,000	99%	2	6,000
+All deals	483	2,475,452	100%	5,125	156	1,669,940	76%	49	1,437,639
+Is CRM's type right? Won deals by CRM type against whether the client is new in Books
+CRM DEAL TYPE	DEALS FROM CLIENTS NEW IN 2026	AED	DEALS FROM RETURNING CLIENTS	AED
+New business	23	86,262	17	108,324
+Upselling (existing client)	36	131,808	142	858,123
+Retainer (existing client)	43	201,173	222	1,089,762
+All won deals	102	419,243	381	2,056,209
+TAKEAWAY CRM's type and the Books evidence disagree. 17 deals worth AED 108,324 are tagged New Business but belong to clients already invoiced in 2025. 79 deals worth AED 332,981 from clients that are new in 2026 are tagged Retainer, Upselling or nothing. Only 23 deals worth AED 86,262 are both tagged New Business and from a new client. Won CRM value from new clients is AED 419,243 (16.9%) against AED 194,586 that the report counts as new business.
+Upselling: what was sold to existing clients
+SERVICE	WON DEALS	WON, AED	% OF WON AED
+Branding & design	32	240,097	24.3%
+Service not stated in deal name	20	155,640	15.7%
+Events & activation	3	133,400	13.5%
+Website & development	20	122,488	12.4%
+PR & influencer	12	117,601	11.9%
+Paid ads & performance	57	107,600	10.9%
+Staffing & recruitment	17	56,992	5.8%
+Video & production	13	42,743	4.3%
+Print & packaging	4	13,370	1.4%
+Total upselling	178	989,931	100%
+Upselling: largest clients
+CLIENT	UPSELL DEALS	WON, AED	% OF UPSELL AED
+Star Giga Establishment Limited	6	141,650	14.3%
+Crystal Bay Development	9	139,417	14.1%
+AGN Skyline Real Estate Development	8	120,423	12.2%
+Zedor Development	17	75,619	7.6%
+Zimaya	3	72,700	7.3%
+Arabian Paws	20	69,193	7.0%
+Mashriq Elite	12	56,418	5.7%
+Iman Developer	3	54,025	5.5%
+Dubai Data	9	49,711	5.0%
+Al Habtoor Real Estate	9	37,200	3.8%
+All 32 upsell clients	178	989,931	100%
+Upselling: why deals were lost
+LOSS REASON	LOST DEALS	LOST, AED	% OF LOST AED
+Future Interest	17	197,000	38.1%
+Lack of response	3	150,000	29.0%
+No reason logged	18	103,362	20.0%
+Price	5	19,000	3.7%
+Other	4	15,000	2.9%
+Unqualified Customer	6	13,000	2.5%
+Competition	2	10,000	1.9%
+Expectation Mismatch	1	8,000	1.5%
+Missed Follow Ups	1	2,000	0.4%
+Total lost	57	517,362	100%
+New business: what was sold
+SERVICE	WON DEALS	WON, AED	% OF WON AED
+PR & influencer	5	52,000	26.7%
+Service not stated in deal name	9	35,649	18.3%
+Social media (SMM)	5	35,500	18.2%
+Branding & design	9	32,575	16.7%
+Website & development	3	16,000	8.2%
+Video & production	6	9,862	5.1%
+SEO / AEO / GEO	2	8,000	4.1%
+Staffing & recruitment	1	5,000	2.6%
+Total new business	40	194,586	100%
+New business: lead source and win rate
+LEAD SOURCE	WON DEALS	WON, AED	LOST DEALS	LOST, AED	WIN RATE
+Abdullah Reference	29	129,686	47	311,578	38%
+Meta	2	9,000	20	107,000	9%
+Fahad Reference	5	6,900	16	79,000	24%
+Reference	2	45,000	7	591,000	22%
+Referral	2	4,000	2	35,000	50%
+Commission Agent	0	0	2	9,500	0%
+Inbound	0	0	2	6,500	0%
+Google Ads	0	0	1	0	0%
+New business: why deals were lost
+LOSS REASON	LOST DEALS	LOST, AED	% OF LOST AED
+Competition	5	609,500	53.5%
+Future Interest	26	142,200	12.5%
+No reason logged	10	93,518	8.2%
+Price	19	89,000	7.8%
+Lack of response	18	78,860	6.9%
+Unqualified Customer	10	72,000	6.3%
+Other	6	47,500	4.2%
+Wrong Target	2	4,000	0.4%
+Expectation Mismatch	1	3,000	0.3%
+Total lost	97	1,139,578	100%
+
+New business here is 40 won and 97 lost deals, including the untyped ones. "New client" uses the Books test (no 2025 invoice). Service is read from the deal name.
 
 Quarter by quarter
 QUARTER	INVOICED EX-VAT (BOOKS), AED	INVOICES	AVERAGE INVOICE, AED	CRM WON DEALS	WON, AED	AVERAGE WON DEAL, AED	LOST DEALS	LOST, AED	WIN RATE	NEW-BUSINESS WINS	NEW-BUSINESS WON, AED

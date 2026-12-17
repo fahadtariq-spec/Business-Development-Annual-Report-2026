@@ -15,7 +15,19 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased;font-size:15px}
-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30;box-shadow:0 2px 12px rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s}
+header.hide{transform:translateY(-102%);box-shadow:none}
+header:focus-within{transform:none}
+#mnu{position:fixed;top:8px;right:12px;z-index:29;display:none;padding:7px 12px;font-size:13px;border-radius:999px;background:var(--navy);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+body.hdr-hidden #mnu{display:block}
+@media(prefers-reduced-motion:reduce){header{transition:none}}
+#clp{position:fixed;right:16px;top:16px;bottom:16px;width:min(640px,calc(100vw - 32px));z-index:70;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
+#clp[hidden]{display:none}
+#clp .ch{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--navy);color:#fff}#clp .ch b{flex:1}#clp .ch button{background:transparent;color:#fff;padding:2px 8px;font-size:20px}
+#clb{flex:1;overflow:auto;padding:14px 18px}
+#clb .cq{font-weight:700;margin:14px 0 4px}#clb .ca{line-height:1.55}#clb .ca table{border-collapse:collapse;margin:8px 0;font-size:13.5px}#clb .ca th,#clb .ca td{border:1px solid var(--line);padding:4px 8px;text-align:left}#clb .note{font-size:12.5px;color:var(--mute);background:var(--tint);border-radius:8px;padding:8px 10px;margin:6px 0}
+#clp form{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}#clp form input{flex:1}
+
 header:after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--blue),var(--green))}
 .top{display:grid;grid-template-columns:auto minmax(280px,640px) auto;gap:18px;align-items:center;padding:12px 24px;max-width:1380px;margin:0 auto}
 .brand{font-weight:800;font-size:17px;letter-spacing:.6px;line-height:1.2}
@@ -118,7 +130,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 24px 40px;font-size:12.5px;color
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:900px){.top{grid-template-columns:1fr auto;padding:10px 14px}.gs{grid-column:1/-1;order:3}.eg{display:none}.grp{padding:8px 14px}.grp a{min-width:200px}nav{padding:0 10px}main{padding:18px 14px 70px}h1{font-size:26px}.g2{grid-template-columns:1fr}.chip .t{display:none}}
 @media(max-width:520px){.grp a{min-width:165px;padding:7px 10px}.grp a small{display:none}.kpi .n{font-size:24px}th,td{padding:7px 8px;font-size:13px}}
-@media print{header,.chips,.ask,.tools,.sub,.acts,.gs{display:none!important}body{background:#fff;color:#000;font-size:12px}main{padding:0;max-width:none}.kpi,.card,.tw,.wrap,.bars{box-shadow:none;break-inside:avoid}.wrap{max-height:none;overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}@page{margin:12mm}}
+@media print{#clp,#mnu,header,.chips,.ask,.tools,.sub,.acts,.gs{display:none!important}body{background:#fff;color:#000;font-size:12px}main{padding:0;max-width:none}.kpi,.card,.tw,.wrap,.bars{box-shadow:none;break-inside:avoid}.wrap{max-height:none;overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}@page{margin:12mm}}
 </style>
 </head>
 <body>
@@ -126,13 +138,15 @@ footer{max-width:1280px;margin:0 auto;padding:0 24px 40px;font-size:12.5px;color
 <header>
  <div class="top">
   <div class="brand">MYSTIC ADVERTISING<small>Business Development Annual Report 2026 · AGM · data as of 15 Dec 2026</small></div>
-  <form class="gs" id="gsf"><label for="gs">Ask anything</label><div class="gsrow"><input id="gs" type="search" placeholder="e.g. who owes us money? · Fahad's credited revenue · proposals for Zedor" autocomplete="off"><button>Ask</button></div>
-   <div class="eg">Try: <a href="#/books/ask?q=who%20owes%20us%20money">who owes us money</a><a href="#/books/ask?q=how%20much%20revenue%20is%20credited%20to%20fahad">Fahad's credited revenue</a><a href="#/books/ask?q=lost%20deals%20by%20reason">lost deals by reason</a><a href="#/books/ask?q=revenue%20by%20month">revenue by month</a></div></form>
+  <form class="gs" id="cqf"><label for="cq">Ask Claude</label><div class="gsrow"><input id="cq" type="search" maxlength="500" placeholder="Ask Claude about this report: a client, revenue, proposals by industry, 2025 vs 2026…" autocomplete="off"><button>Ask Claude</button></div>
+   <div class="eg">Try: <a href="#" data-cq="Which industries did we send the most proposals to, and how many became invoices?">proposals by industry</a><a href="#" data-cq="What did the 2025 report cover that this report does not?">gaps vs 2025</a><a href="#" data-cq="Who owes us money and how much?">who owes us</a><a href="#" data-cq="How much revenue came from social media, PR and branding in 2026 and in 2025?">social, PR, branding</a></div></form>
   <div class="acts"><span class="chip" id="live" title="Data status"><span class="t">Snapshot 15 Dec 2026</span></span><button class="ib" id="thm" type="button" aria-label="Toggle dark mode" title="Light / dark">◐</button><button class="ib" id="prt" type="button" aria-label="Print" title="Print or save as PDF">⎙</button></div>
  </div>
  <div id="grp" class="grp"></div>
  <nav id="nav"></nav>
 </header>
+<button id="mnu" type="button" aria-label="Show menu">▲ Menu</button>
+<aside id="clp" hidden aria-label="Ask Claude"><div class="ch"><b>Claude · answers from this report</b><button type="button" id="clx" aria-label="Close">×</button></div><div id="clb"></div><form id="clf"><input id="clq" type="search" maxlength="500" placeholder="Ask a follow-up…" autocomplete="off"><button>Ask</button></form></aside>
 <main id="view" tabindex="-1"></main>
 <footer>Revenue is invoiced ex-VAT: the tax-exclusive amount on each Zoho Books invoice (19 invoices are VAT-exempt; for the rest it is total ÷ 1.05). CRM figures are Zoho CRM Deals with a 2026 closing date. No CRM or Books record has been changed for this report. #YOURNEXTBIGMOVE</footer>
 
@@ -163,7 +177,7 @@ const OPEN=DEALS.filter(d=>!/^Closed/.test(d.stage));
 const sum=(a,f)=>a.reduce((s,x)=>s+(f(x)||0),0);
 
 const GROUPS=[
- {id:'dept',n:'1',name:'Department report',sub:'Business Development team: Fahad and Abdullah together',tabs:[['overview','Overview'],['vs25','2025 vs 2026'],['revenue','Revenue'],['industry','Industries'],['services','Services sold'],['sources','Sources & clients'],['crmleads','CRM leads'],['funnel','Funnel'],['meetings','Meetings'],['outreach','Outreach & ads'],['pipeline','Pipeline'],['prospects','Prospects Jan–Mar'],['winrate','Win rates'],['lost','Lost deals'],['plan','Plan 2027']]},
+ {id:'dept',n:'1',name:'Department report',sub:'Business Development team: Fahad and Abdullah together',tabs:[['overview','Overview'],['vs25','2025 vs 2026'],['cover','2025 deck check'],['revenue','Revenue'],['industry','Industries'],['services','Services sold'],['sources','Sources & clients'],['crmleads','CRM leads'],['funnel','Funnel'],['meetings','Meetings'],['outreach','Outreach & ads'],['pipeline','Pipeline'],['prospects','Prospects Jan–Mar'],['winrate','Win rates'],['lost','Lost deals'],['plan','Plan 2027']]},
  {id:'fahad',n:'2',name:"Fahad's report",sub:'Fahad only: credited revenue, effort and leads',tabs:[['fahad','Summary'],['work','Effort & proposals'],['location','Dubai vs Pakistan'],['leads','WhatsApp leads']]},
  {id:'data',n:'3',name:'Open Books',sub:'Every invoice, deal, task and quotation. Search or ask',tabs:[['books','Open Books']]}];
 const BOARD=false;/*BOARD*/
@@ -171,7 +185,7 @@ if(BOARD){GROUPS[1].tabs=GROUPS[1].tabs.filter(x=>x[0]!=='target');GROUPS[1].sub
 const TABS=GROUPS.flatMap(g=>g.tabs);
 const GRP=k=>GROUPS.find(g=>g.tabs.some(x=>x[0]===k))||GROUPS[0];
 const KP=(n,l,go,hot)=>`<a class="kpi ${hot?'hot':''}" href="${go}"><div class="n">${n}</div><div class="l">${l}</div><div class="go">Open →</div></a>`;
-const T=(head,rows,cls={})=>`<div class="tw"><table class="${cls.nt?'nt':''}" ${cls.lab?`data-lab="${cls.lab}"`:''}><tr>${head.map((h,i)=>`<th class="${i>0&&cls.num!==false?'r':''}">${h}</th>`).join('')}</tr>${rows.map(r=>`<tr class="${r.tot?'tot':''}">${(r.c||r).map((c,i)=>`<td class="${i>0&&cls.num!==false?'r':''}">${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const T=(head,rows,cls={})=>`<div class="tw"><table class="${cls.nt?'nt':''}" ${cls.nk?'data-notk="1"':''} ${cls.lab?`data-lab="${cls.lab}"`:''}><tr>${head.map((h,i)=>`<th class="${i>0&&cls.num!==false?'r':''}">${h}</th>`).join('')}</tr>${rows.map(r=>`<tr class="${r.tot?'tot':''}">${(r.c||r).map((c,i)=>`<td class="${i>0&&cls.num!==false?'r':''}">${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const L=(t,h)=>`<a class="lnk" href="${h}">${t}</a>`;
 const AQ=q=>'#/books/ask?q='+encodeURIComponent(q);
 const IM=i=>'#/books/invoices?q=2026-'+String(i+1).padStart(2,'0');
@@ -182,11 +196,11 @@ V.overview=()=>`
 <p class="lede">Existing clients and one referral source carry the business. 2027 needs a second source of new clients and a cleaner pipeline.</p>
 <div class="grid g4">
 ${KP('AED 2.43M','Invoiced this year, ex-VAT. 71% of 2025','#/books/invoices',1)}
-${KP('22.0%','of the July–December budget invoiced',AQ('budget'))}
-${KP('7.9%','of won value is new business (40 wins)','#/books/deals?stage=Closed Won&type=New Business')}
+${KP('22.0%','of the July–December budget invoiced: AED 1,024,605 of AED 4,663,314',AQ('budget'))}
+${KP(pct(NB_AMT(),TW_AMT()),'of won value is new business: AED '+f0(NB_AMT())+' of '+f0(TW_AMT())+' (40 wins)','#/books/deals?stage=Closed Won&type=New Business')}
 ${KP('AED 1.44M','Open pipeline, 49 deals','#/pipeline')}
 ${KP('29.2% | 25.2%','New-business win rate: by deal | by account','#/lost')}
-${KP('79%','of won value from one lead source','#/sources')}
+${KP(pct(tkTop(WON,d=>d.src,d=>d.amt)[0][1],TW_AMT()),'of won value from one lead source: AED '+f0(tkTop(WON,d=>d.src,d=>d.amt)[0][1]),'#/sources')}
 ${KP('133 leads','from AED 11.3K of Meta ads',AQ('meta ads'))}
 ${KP('~585 calls','cold calls made; 1 interested lead',AQ('cold calls'))}
 </div>
@@ -305,7 +319,7 @@ V.sources=()=>{
  const byacct=groupBy(WON,d=>d.acct,d=>d.amt).slice(0,10);
  const oth=[...new Set(WON.filter(d=>d.src==='To confirm').map(d=>d.acct))].join(', ');
  const row=(k,x,link)=>[`<a class="lnk" href="${link}">${esc(k)}${k==='To confirm'&&link.includes('src=')?' ('+esc(oth)+')':''}</a>`,x.n,f2(x.v),(x.v/tot*100).toFixed(1)+'%'];
- return `<h1>Sources & clients</h1><p class="lede">Existing clients bring 92% of won value. One lead source brings 79%. CRM Closed Won: ${WON.length} deals, AED ${f2(tot)}.</p>
+ return `<h1>Sources & clients</h1><p class="lede">Existing clients bring ${pct(tot-NB_AMT(),tot,0)} of won value (AED ${f0(tot-NB_AMT())}). One lead source brings ${pct(bysrc[0][1].v,tot,0)} (AED ${f0(bysrc[0][1].v)}). CRM Closed Won: ${WON.length} deals, AED ${f2(tot)}.</p>
 <h2>Deal type</h2>${T(['Deal type','Deals','Won, AED','Share'],bytype.map(([k,x])=>row(k,x,'#/books/deals?stage=Closed Won&type='+encodeURIComponent(k))))}
 <h2>Lead source</h2>${T(['Lead source','Deals','Won, AED','Share'],bysrc.map(([k,x])=>row(k,x,'#/books/deals?stage=Closed Won&src='+encodeURIComponent(k))))}
 <p class="src">Fahad tags clients for the 50% split in ${L('Closed Won attribution','#/books/clients')}.</p>
@@ -333,8 +347,8 @@ ${T(['Month','Spend, AED','Leads','AED / lead'],[['January','1,642.87',8,205],['
 <div class="warn"><b>${L('MBRAH Digital Campaign 2027',AQ('tender'))} closes 22 Dec, 12:00.</b> Sealed AED bid. Needs a paid eSupply licence (AED 6,941 year 1 incl. VAT). Decision: bid or pass, and who owns it.</div>
 <h2>AI offer with Talha (exploratory)</h2>
 <p class="src">From the 12 Dec meeting with Talha, Abdullah, Fahad, Saad and Rebecca. No scope, price or terms agreed.</p>
-${T(['Offer','Existing clients','New clients'],[['Brand system (AI-ready guidelines)','Make current guidelines AI-ready: Star Giga, Zimaya, Zedor, Crystal Bay','Lead with branding, then website'],['Content and social production','Pilot on social media retainers (46% of won value)','Developers and hospitality'],['AI training (8 weeks)','Marketing and learning heads at corporate clients','Enterprise and semi-government'],['Agency workflow tools','Faster proposals, our biggest effort','Tenders, including MBRAH'],['48-hour delivery (Abdullah)','Quick add-ons for retainer clients','Entry offer for new relationships']].map(r=>[L(r[0],AQ('ai offer')),r[1],r[2]]),{num:false})}
-<div class="grid g2"><div class="card"><h3>Why it fits</h3>92% of won value is existing clients, so they are the first buyers. Proposals are 24.8% of Fahad's tasks, so proposal tools target our biggest cost. The bundled "DM" pitch won only 5%: lead with one named service.</div>
+${T(['Offer','Existing clients','New clients'],[['Brand system (AI-ready guidelines)','Make current guidelines AI-ready: Star Giga, Zimaya, Zedor, Crystal Bay','Lead with branding, then website'],['Content and social production','Pilot on social media retainers (47% of won value, AED 1,165,969)','Developers and hospitality'],['AI training (8 weeks)','Marketing and learning heads at corporate clients','Enterprise and semi-government'],['Agency workflow tools','Faster proposals, our biggest effort','Tenders, including MBRAH'],['48-hour delivery (Abdullah)','Quick add-ons for retainer clients','Entry offer for new relationships']].map(r=>[L(r[0],AQ('ai offer')),r[1],r[2]]),{num:false})}
+<div class="grid g2"><div class="card"><h3>Why it fits</h3>92% of won value (AED ${f0(TW_AMT()-NB_AMT())}) is existing clients, so they are the first buyers. Proposals are 24.8% of Fahad's tasks, so proposal tools target our biggest cost. The bundled "DM" pitch won only 5%: lead with one named service.</div>
 <div class="card"><h3>Proposed approach (tentative)</h3>Pilot with 3 retainer clients first. Offer AI-ready brand guidelines as the low-cost entry. Pitch AI training to enterprise only after Talha's research arrives. No revenue or price estimated.</div></div>
 <div class="warn"><b>Open:</b> Talha sends the research document. Branding-system scope due within 48 hours of the next meeting (no owner yet). Pricing and partner terms not discussed.</div>
 <h2>Outsourced outreach (Reforge GTM)</h2>
@@ -372,9 +386,9 @@ V.lost=()=>{
 
 V.plan=()=>`<h1>Plan 2027 and decisions</h1>
 <h2>Problems and fixes</h2>
-${T(['Problem','Evidence','Fix'],[[L('Few new clients','#/books/deals?stage=Closed Lost&type=New Business'),'40 wins, 97 new-business losses','Weekly new-business review; loss reason required'],[L('Too few sources','#/sources'),'79% from one lead source; top 5 hold a third','Grow commission agents (34 deals) and referrals'],[L('Cold outreach does not convert',AQ('cold calls')),'About 585 calls, 1 interested lead; 27% dead numbers','Check lists; log replies; start with warm segments'],[L('Slow collection','#/books/invoices?status=overdue'),'AED 149K owed on 40 invoices','Automatic reminders; escalate at 30 days'],[L('Untidy CRM','#/pipeline'),'37 open deals past their dates; 11 with no amount','Monthly scrub; amount and date mandatory'],[L('Ads not tracked',AQ('meta ads')),'133 Meta leads in Ads Manager, 94 in CRM','Sync leads to CRM; monthly ads report']],{num:false})}
+${T(['Problem','Evidence','Fix'],[[L('Few new clients','#/books/deals?stage=Closed Lost&type=New Business'),'40 wins, 97 new-business losses','Weekly new-business review; loss reason required'],[L('Too few sources','#/sources'),pct(tkTop(WON,d=>d.src,d=>d.amt)[0][1],TW_AMT(),0)+' (AED '+f0(tkTop(WON,d=>d.src,d=>d.amt)[0][1])+') from one lead source; top 5 hold a third','Grow commission agents (34 deals) and referrals'],[L('Cold outreach does not convert',AQ('cold calls')),'About 585 calls, 1 interested lead; 27% dead numbers','Check lists; log replies; start with warm segments'],[L('Slow collection','#/books/invoices?status=overdue'),'AED 149K owed on 40 invoices','Automatic reminders; escalate at 30 days'],[L('Untidy CRM','#/pipeline'),'37 open deals past their dates; 11 with no amount','Monthly scrub; amount and date mandatory'],[L('Ads not tracked',AQ('meta ads')),'133 Meta leads in Ads Manager, 94 in CRM','Sync leads to CRM; monthly ads report']],{num:false})}
 <h2>Proposed 2027 targets</h2>
-${T(['Objective','2026','2027 target'],[[L('New-business share of won value','#/books/deals?stage=Closed Won&type=New Business'),'7.9%','15%'],[L('New-business win rate, by account',AQ('win rate')),'25.2%','31%'],[L('Top 5 accounts, share of won value',AQ('top 5 accounts')),'33.4%','Below 30%'],[L('Share from Abdullah Reference','#/books/deals?stage=Closed Won&src=Abdullah Reference'),'79.1%','Below 65%'],[L('Money owed, incl. VAT','#/books/invoices?status=overdue'),'AED 149K','Below AED 100K'],[L('Open deals past closing date','#/pipeline'),'37 of 49','0 at each month end'],[L('Open or lost deals with no amount','#/pipeline'),'11 open, 31 lost','0'],[L('Meta cost per lead',AQ('meta ads')),'AED 85','AED 70 or lower']],{num:false})}
+${T(['Objective','2026','2027 target'],[[L('New-business share of won value','#/books/deals?stage=Closed Won&type=New Business'),pct(NB_AMT(),TW_AMT())+' · AED '+f0(NB_AMT()),'15%'],[L('New-business win rate, by account',AQ('win rate')),'25.2%','31%'],[L('Top 5 accounts, share of won value',AQ('top 5 accounts')),pct(tkTop(WON,d=>d.acct,d=>d.amt).slice(0,5).reduce((a,r)=>a+r[1],0),TW_AMT())+' · AED '+f0(tkTop(WON,d=>d.acct,d=>d.amt).slice(0,5).reduce((a,r)=>a+r[1],0)),'Below 30%'],[L('Share from Abdullah Reference','#/books/deals?stage=Closed Won&src=Abdullah Reference'),pct(tkTop(WON,d=>d.src,d=>d.amt)[0][1],TW_AMT())+' · AED '+f0(tkTop(WON,d=>d.src,d=>d.amt)[0][1]),'Below 65%'],[L('Money owed, incl. VAT','#/books/invoices?status=overdue'),'AED 149K','Below AED 100K'],[L('Open deals past closing date','#/pipeline'),'37 of 49','0 at each month end'],[L('Open or lost deals with no amount','#/pipeline'),'11 open, 31 lost','0'],[L('Meta cost per lead',AQ('meta ads')),'AED 85','AED 70 or lower']],{num:false})}
 <h2>2027 revenue target: options</h2>
 <div class="card"><div class="tools"><label>Revenue AED <input id="rv" type="number" value="3000000" step="100000" style="width:150px"></label><label>New-business share % <input id="ns" type="number" value="15" style="width:70px"></label><label>Avg deal AED <input id="ad" type="number" value="4658" style="width:90px"></label><label>Win rate % <input id="wr" type="number" value="23.8" step="0.1" style="width:70px"></label></div><div id="calc" style="font-size:16px"></div></div>
 ${T(['Option','Revenue','Per month','Wins / month','Deals to decide / month'],[['Flat to 2026','AED 2.43M','AED 203K','6.5','27',2430000],['Midpoint','AED 3.00M','AED 250K','8.1','34',3000000],['Back to 2025 level','AED 3.42M','AED 285K','9.2','39',3420000]].map(r=>[`<a class="lnk act" href="#/plan" data-rv="${r[5]}">${r[0]}</a>`,r[1],r[2],r[3],r[4]]))}
@@ -383,6 +397,7 @@ ${T(['Option','Revenue','Per month','Wins / month','Deals to decide / month'],[[
 ${T(['Channel','Rule'],[[L('Referrals','#/sources'),'Ask each active client for 2 introductions a month'],[L('Agents','#/books/deals?stage=Closed Won&src=Commission Agent'),'One-page offer sheet; drop inactive agents every three months'],[L('WhatsApp',AQ('whatsapp campaign')),'Up to 600 warm, opted-in contacts a month; one offer, one reply button'],[L('Email',AQ('email follow-up')),'Follow up on day 3 with non-repliers'],[L('Phone',AQ('cold calls')),'Day 7, repliers only; no cold calling from raw lists'],[L('LinkedIn',AQ('linkedin')),'Named real-estate marketers; stop after 90 days with no meeting'],[L('AI offer (tentative)',AQ('ai offer')),'Pilot with 3 retainer clients; AI-ready brand guidelines as the entry'],[L('Meta ads',AQ('meta ads')),'Fixed monthly budget; funnel report every 10 days'],[L('Government tenders',AQ('tender')),'Two qualified bids a month']],{num:false})}
 <h2>Decisions needed</h2>
 <ol style="font-size:16px;line-height:1.7"><li>Confirm the reporting basis: invoiced revenue, ex-VAT, one CRM deal per invoice. ${L('See Revenue','#/revenue')}</li><li>Set the 2027 revenue target. <a class="lnk act" href="#/plan" data-goto="calc">Open calculator</a></li><li>Set the 2027 new-business and ads budget. ${L('See ads results',AQ('meta ads'))}</li><li>Approve, change or reject the targets above.</li><li>Approve the CRM clean-up: NAR SMM, NAR SEO and Zedor SEO (suspected duplicates), the Mashriq and Sams back-entries, AA HMB SMM (AED 10,000, no invoice) and the Fempowerment repeats. ${L('Review the records','#/books/deals?q=Mashriq')}</li><li>Tenders: bid or pass on ${L('MBRAH',AQ('tender'))} before 22 Dec, and name the bid owner.</li><li>${L('Reforge GTM',AQ('reforge'))}: do not sign now.</li></ol>
+${recSection()}
 <h2>Automation and benchmark</h2>
 <div class="grid g2"><div class="card"><h3>In place</h3>Zoho Books → CRM (each invoice creates a Closed Won deal); closed-lost outreach, five messages a day. Next: overdue-invoice reminders, flag open deals past closing date, Meta lead sync, monthly BD report from the same queries.</div>
 <div class="card"><h3>Benchmark (AgencyAnalytics 2026, 494 agencies)</h3>Our 25.2% win rate by account compares with a 31–50% band held by 33% of agencies. 46% of our won accounts buy 3+ services vs 56% of clients. Self-reported survey; read with care.</div></div>`;
@@ -390,7 +405,7 @@ ${T(['Channel','Rule'],[[L('Referrals','#/sources'),'Ask each active client for 
 /* ---------- Open Books ---------- */
 const BS={};
 function books(sub,q){
- const subs=[['invoices','Invoices'],['deals','Deals'],['clients','Closed Won attribution'],['props','Proposals by client'],['asana','Asana tasks'],['quotes','Zoho Books estimates'],['trails','Client trails'],['leads','Leads (184)'],['logs','Outreach logs'],['ask','Ask anything']];
+ const subs=[['invoices','Invoices'],['deals','Deals'],['clients','Closed Won attribution'],['props','Proposals by client'],['asana','Asana tasks'],['quotes','Zoho Books estimates'],['trails','Client trails'],['leads','Leads (184)'],['logs','Outreach logs'],['ask','Quick search']];
  const bar=`<div class="sub">${subs.map(([k,t])=>`<a href="#/books/${k}" class="${k===sub?'on':''}">${t}</a>`).join('')}</div>`;
  return `<h1>Open Books</h1><p class="lede">Every 2026 invoice (${OKINV.length}) and deal (${DEALS.length}). Search, filter, export or ask. Nothing here changes Books or CRM.</p>${bar}<div id="bk"></div>`;
 }
@@ -763,7 +778,7 @@ V.vs25=()=>{
  const m26=sum(Y.mt,r=>r[1]);
  const rows=[
   ['Invoiced revenue, ex-VAT (AED)',f0(REV25),f0(REV26),sg(REV26-REV25),pc(REV26,REV25)],
-  ['Real Estate share of revenue',((Y.y25.ind[0][1]/REV25)*100).toFixed(1)+'%',((RE26/REV26)*100).toFixed(1)+'%','','' ],
+  ['Real Estate share of revenue',((Y.y25.ind[0][1]/REV25)*100).toFixed(1)+'% · AED '+f0(Y.y25.ind[0][1]),((RE26/REV26)*100).toFixed(1)+'% · AED '+f0(RE26),sg(RE26-Y.y25.ind[0][1]),''],
   ['Leads logged in CRM','385','184',sg(184-385),pc(184,385)],
   ['Calendar meetings, all types',f0(Y.y25.meetTot),f0(m26),sg(m26-Y.y25.meetTot),pc(m26,Y.y25.meetTot)],
   ['Proposals / pitch decks sent','218 (deck count)','165 Books quotations',sg(165-218),pc(165,218)],
@@ -793,20 +808,24 @@ function indCmp(){const a=Y.y25.ind;const g=k=>(Y.ind.find(r=>r[0]===k)||[0,0])[
 const IND=(()=>{const m=[],u=[0,0,0];Y.ind.forEach(r=>{if(/^(Unspecified|Not categorised)$/.test(r[0])){u[0]+=r[1];u[1]+=r[2];u[2]+=r[3]}else m.push(r)});m.push(['Industry not classified',u[0],u[1],u[2]]);return m.sort((a,b)=>b[1]-a[1])})();
 V.industry=()=>{const rows=IND,tot=sum(rows,r=>r[1]);
  return `<h1>Industries</h1><p class="lede">Real Estate brings ${((RE26/REV26)*100).toFixed(0)}% of revenue from ${(Y.ind.find(r=>/Real estate/i.test(r[0]))||[0,0,0])[2]} clients. Every other industry is small.</p>
-<div class="grid g3">${KP('AED '+f0(RE26),'Real Estate invoiced ex-VAT','#/books/clients')}${KP(((RE26/REV26)*100).toFixed(1)+'%','of 2026 revenue (2025: '+((Y.y25.ind[0][1]/REV25)*100).toFixed(1)+'%)','#/vs25')}${KP(rows.length-1+' industries','tagged on clients; one group not yet classified','#/books/clients')}</div>
+<div class="grid g3">${KP('AED '+f0(RE26),'Real Estate invoiced ex-VAT','#/books/clients')}${KP(((RE26/REV26)*100).toFixed(1)+'%','of 2026 revenue: AED '+f0(RE26)+' of '+f0(REV26)+' (2025: '+((Y.y25.ind[0][1]/REV25)*100).toFixed(1)+'%, AED '+f0(Y.y25.ind[0][1])+')','#/vs25')}${KP(rows.length-1+' industries','tagged on clients; one group not yet classified','#/books/clients')}</div>
 <h2>Revenue by industry, 2026</h2>${T(['Industry','Revenue (AED, ex-VAT)','Share','Clients','Invoices','Revenue per client'],[...rows.map(r=>[L(esc(r[0]),AQ('industry '+r[0])),f0(r[1]),(r[1]/tot*100).toFixed(1)+'%',r[2],r[3],f0(r[1]/r[2])]),{tot:1,c:['Total',f0(tot),'100%',sum(rows,r=>r[2]),sum(rows,r=>r[3]),f0(tot/sum(rows,r=>r[2]))]}],{nt:1})}
 <p class="src">Built from ${OKINV.length} non-draft Books invoices matched to client industry tags: total AED ${f2(tot)} equals the Books total. "Industry not classified" holds ${rows.find(r=>/not classified/i.test(r[0]))[2]} clients that need an industry tag in CRM.</p>
-<h2>2025 industry split (last year's deck)</h2>${T(['Industry','2025 revenue (AED)','Share of 2025'],Y.y25.ind.map(r=>[r[0],f0(r[1]),(r[1]/REV25*100).toFixed(1)+'%']),{nt:1})}`};
+<h2>Services delivered and average revenue per service, 2026</h2>${ind26Table()}
+<h2>2025 industry split, all industries (last year's deck)</h2>${ind25Table()}`};
 
 V.services=()=>{const r26=svcRows(),t26=sum(r26,r=>r[1]);const st=Y.st,tt=sum(st,r=>r[1]);
  return `<h1>Services sold</h1><p class="lede">Digital marketing (social media, ads, personal profile) is ${(r26[0][1]/t26*100).toFixed(0)}% of 2026 revenue. It was ${(1458230/REV25*100).toFixed(0)}% in 2025.</p>
 <h2>Revenue by service line, 2026 vs 2025</h2>${svcCmp()}
 <h2>Full-year revenue by service, month by month</h2>${L('Open the Revenue page for the monthly service table','#/revenue')}
-<h2>CRM deals by stage (all ${tt} deals)</h2>${T(['Stage','Deals','Share'],st.map(r=>[L(esc(r[0]),'#/books/deals?stage='+encodeURIComponent(r[0])),r[1],(r[1]/tt*100).toFixed(1)+'%']))}
+<h2>CRM deals by stage (all ${tt} deals)</h2>${T(['Stage','Deals','Share','Value, AED'],st.map(r=>[L(esc(r[0]),'#/books/deals?stage='+encodeURIComponent(r[0])),r[1],(r[1]/tt*100).toFixed(1)+'%',f0(stgAED(r[0]))]))}
 <p class="src">2025 pipeline by CRM status: Closed Lost 173, Won 92, Negotiation 30, Proposal 17, Discovery 6 (318 deals). 2026 has more rows because retainers carry one Closed Won deal per monthly invoice.</p>
-<h2>Services converted (win rate)</h2>${T(['Service','2025 conversion','2026 win rate (won ÷ decided)','2026 won','2026 lost'],[['Branding','44.0%',wr('Branding & design'),...wl('Branding & design')],['PR','40.0%',wr('PR & influencer'),...wl('PR & influencer')],['Video','34.4%',wr('Video & production'),...wl('Video & production')],['Paid ads','21.7%',wr('Paid ads & performance'),...wl('Paid ads & performance')],['Digital marketing (social)','21.5%',wr('Social media (SMM)'),...wl('Social media (SMM)')],['Events','14.3%',wr('Events & activation'),...wl('Events & activation')]],{nt:1})}
+<h2>Services offered: deals by service, with value</h2>${svcOfferedTable()}
+<h2>Services converted: win rate, AED and accounts</h2>${svcConvTable()}
+<h2>Services converted, 2025 comparison (win rate)</h2>${T(['Service','2025 conversion','2026 win rate (won ÷ decided)','2026 won','2026 lost'],[['Branding','44.0%',wr('Branding & design'),...wl('Branding & design')],['PR','40.0%',wr('PR & influencer'),...wl('PR & influencer')],['Video','34.4%',wr('Video & production'),...wl('Video & production')],['Paid ads','21.7%',wr('Paid ads & performance'),...wl('Paid ads & performance')],['Digital marketing (social)','21.5%',wr('Social media (SMM)'),...wl('Social media (SMM)')],['Events','14.3%',wr('Events & activation'),...wl('Events & activation')]],{nt:1})}
 <p class="src">Not like-for-like. 2026 Closed Won counts one deal per monthly retainer invoice, so social media and ads look near 100%. Branding, PR, Video and Events are the fairer comparison. See ${L('Win rates','#/winrate')} for industry and service detail.</p>`};
-function wl(k){const p=D.w.prop.filter(x=>x[5]===k);return [p.filter(x=>x[3]==='Closed Won').length,p.filter(x=>x[3]==='Closed Lost').length]}
+function wl(k){const p=D.w.prop.filter(x=>x[5]===k);return [p.filter(x=>pst(x)==='Closed Won').length,p.filter(x=>pst(x)==='Closed Lost').length]}
+const pst=p=>{const d=DKEY[p[0]+'|'+p[2]];return d?d.stage:p[3]};
 function wr(k){const [w,l]=wl(k);return w+l?Math.round(w/(w+l)*100)+'%':'–'}
 
 V.crmleads=()=>{const Ls=Y.leads,t=Ls.total,mx=Math.max(...Ls.mon.map(r=>r[1]));
@@ -818,6 +837,8 @@ V.crmleads=()=>{const Ls=Y.leads,t=Ls.total,mx=Math.max(...Ls.mon.map(r=>r[1]));
 <h2>Leads by source</h2>${T(['Source','Leads','Share'],Ls.src.map(r=>[r[0],r[1],(r[1]/t*100).toFixed(1)+'%']))}
 <h2>Leads by status</h2>${T(['Status','Leads','Share'],Ls.sta.map(r=>[r[0],r[1],(r[1]/t*100).toFixed(1)+'%']))}
 <h2>Leads by industry</h2>${T(['Industry','Leads','Share'],Ls.ind.map(r=>[r[0],r[1],(r[1]/t*100).toFixed(1)+'%']))}
+${leadConvSection()}
+${leads25Section()}
 <div class="warn"><b>Data gap:</b> ${Ls.ind[Ls.ind.length-1][1]} leads (${(Ls.ind[Ls.ind.length-1][1]/t*100).toFixed(0)}%) have no industry and ${Ls.sta[5][1]} have no status. Last year's report also split leads by reply type (callback, price query, unresponsive). CRM has no field for that in 2026. Adding a "Lead response" field in Zoho CRM would restore it.</div>
 <p class="src">Source: Zoho CRM Leads module, records created 1 Jan to 15 Dec 2026. Lead conversion by source on closed deals is on ${L('Sources & clients','#/sources')}.</p>`};
 
@@ -826,13 +847,15 @@ V.funnel=()=>{const Ls=Y.leads;const st=Object.fromEntries(Y.st);
  return `<h1>Funnel</h1><p class="lede">${Ls.total} leads became ${CLI} invoiced clients. Only ${NBW} deals were new business wins, so growth depends on existing accounts.</p>
 <div class="grid g4">${KP(Ls.total,'leads','#/crmleads',1)}${KP(165,'quotations raised','#/books/quotes')}${KP(NBW,'new-business deals won','#/books/deals?stage=Closed Won&type=New Business')}${KP(CLI,'clients invoiced','#/books/clients')}</div>
 <h2>Leads to clients</h2>${T(['Stage','2025','2026'],f,{nt:1})}
-<h2>Where the open work sits</h2>${T(['CRM stage','Deals'],Y.st.map(r=>[L(esc(r[0]),'#/books/deals?stage='+encodeURIComponent(r[0])),r[1]]))}
+<h2>Where the open work sits</h2>${T(['CRM stage','Deals','Value, AED'],Y.st.map(r=>[L(esc(r[0]),'#/books/deals?stage='+encodeURIComponent(r[0])),r[1],f0(stgAED(r[0]))]))}
+${proposalSection()}
 <p class="src">The stages count different things: leads (CRM Leads), quotations (Zoho Books estimates), deals (CRM Deals) and clients (Books invoices). Do not divide one by another. 2025 figures: leads 385, pitch decks 218, project accounts 131 (last year's deck). Meeting counts are on ${L('Meetings','#/meetings')}.</p>`};
 
 V.meetings=()=>{const mt=Y.mt,tot=sum(mt,r=>r[1]);const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];const keys=mt.map(r=>r[0]);
  const byM=MN.map((m,i)=>{const k=String(i+1).padStart(2,'0');const c={};D.w.meet.filter(x=>x[0].slice(0,2)===k).forEach(x=>{const p=purp(x[2],x[3]);c[p]=(c[p]||0)+1});return [m,...keys.map(p=>c[p]||0)]});
  return `<h1>Meetings</h1><p class="lede">${tot} calendar events in 2026. ${(mt.find(r=>/Internal/.test(r[0]))||[0,0])[1]} were internal. Client meetings are the rest, but most titles do not say what the meeting was for.</p>
 <h2>By purpose</h2>${T(['Purpose','Events','Share','2025'],mt.map(r=>[r[0],r[1],(r[1]/tot*100).toFixed(1)+'%',(Y.y25.meet.find(x=>r[0].startsWith(x[0].split(' ')[0]))||['','–'])[1]]))}
+${modeSection()}
 <h2>By month and purpose</h2>${T(['Month',...keys],byM)}
 <div class="card"><b>One meeting count: ${tot} calendar events.</b> Each event is placed by its title, or where the title does not say, by who was invited (attendees, organiser and invite text). 15 calendar entries with no attendees and no purpose, or that were not real meetings, were removed.</div>
 
@@ -840,18 +863,114 @@ V.meetings=()=>{const mt=Y.mt,tot=sum(mt,r=>r[1]);const MN=['Jan','Feb','Mar','A
 const PRULES=[['Interview & recruitment',/interview|recruit/],['Upselling & growth',/upselling|upsell|cross.?sell/],['Internal & team',/^uae discussion|daily sales|internal|agm|annual dinner|celebration|training|team meet|reconciliation|ai adoption|compliance|legal|just chill|mystic google ads/],['Presentation',/presentation|proposal review|pitch/],['Discovery & introduction',/discovery|introduct|intro |services identification|demo/],['Brief & onboarding',/brief|on-?boarding|kick ?off|kickoff/],['Agreement & commercial',/agreement|finalization|finalisation|commercial|negotiat|payment/],['Event',/event|wetex|exhibition|expo/]];
 function purp(t,c){if(c)return c;const s=(t||'').toLowerCase().trim();for(const [k,r] of PRULES)if(r.test(s))return k;return 'Client meeting (purpose not in title)'}
 
+/* ---------- added 17 Dec 2026: 2025 deck cross-check, AED beside percentages ---------- */
+const pct=(a,b,d)=>b?((a/b*100).toFixed(d==null?1:d)+'%'):'–';
+const NB_AMT=()=>sum(WON.filter(d=>d.type==='New Business'),d=>d.amt),TW_AMT=()=>sum(WON,d=>d.amt);
+const stgAED=s=>sum(DEALS.filter(d=>d.stage===s),d=>d.amt);
+const CLI_IND=(()=>{const m={};(D.w.cl||[]).forEach(c=>{const ind=c.ind&&c.ind!=='Not categorised'?c.ind:'Industry not classified';[c.n,...String(c.alias||'').split(' / ')].forEach(a=>{if(a)m[a.toLowerCase()]=ind})});(D.prop||[]).forEach(p=>{const k=m[String(p.name).toLowerCase()];if(k)(p.clm||[]).forEach(a=>{m[String(a).toLowerCase()]=k})});return m})();
+const indOf=a=>CLI_IND[String(a||'').toLowerCase()]||'Industry not classified';
+const DKEY=(()=>{const m={};DEALS.forEach(d=>{m[d.name+'|'+(d.close||'').slice(5)]=d});return m})();
+function oppStats(key){const m={};
+ slFacts().forEach(r=>{const dd=DKEY[r.name+'|'+r.dt];if(dd)r={...r,stg:dd.stage,cli:dd.acct};const k=key==='cind'?indOf(r.cli):r[key];const o=(m[k]=m[k]||{n:0,v:0,w:0,wv:0,l:0,lv:0,o:0,ov:0,acc:new Set(),pairs:new Set()});o.n++;o.v+=r.amt;const s=slStg(r.stg);
+  if(s==='won'){o.w++;o.wv+=r.amt;o.acc.add(r.cli);o.pairs.add(r.cli+'|'+r.svc)}else if(s==='lost'){o.l++;o.lv+=r.amt}else{o.o++;o.ov+=r.amt}});
+ return Object.entries(m).sort((a,b)=>b[1].v-a[1].v)}
+const I25=[['Real Estate',1871289.75,99,18901],['F&B',276005.42,15,25447],['Manufacturing',254469.60,10,18400],['Health Wellbeing',159600,6,26600],['FMCG',157399.52,4,39350],['Consulting',82405.28,13,6339],['Distribution',20416.20,5,5962],['Healthcare',15880.88,5,16100],['Appliances',48300,3,14700],['Author / Publishing',44100,3,3325],['Travel & Tourism',41737,7,3176],['Services',39900,12,4083],['Retail',26250,2,13125],['Automotive',3003,2,4200],['Hospitality',1887.9,2,2100],['Fashion / Apparel',8400,2,1502],['Government',4200,2,944]];
+function ind25Table(){const tot=Y.y25.rev,s=sum(I25,r=>r[1]);let bad=0;
+ const rows=I25.map(r=>{const c=r[1]/r[2],ok=Math.abs(c-r[3])<1;if(!ok)bad++;return [r[0],f0(r[1]),pct(r[1],tot),r[2],f0(c),f0(r[3]),ok?'ok':'<b>differs</b>']});
+ rows.push({tot:1,c:['Total of the rows',f0(s),pct(s,tot),sum(I25,r=>r[2]),'','','']});
+ return T(['Industry (2025 deck)','Revenue, AED','Share of AED 3,421,472','Services delivered','Average per service (revenue ÷ services)','Average printed in deck','Check'],rows,{nt:1,nk:1})+`<p class="src">The 2025 deck's industry rows add to AED ${f0(s)}, which is AED ${f0(tot-s)} (${pct(tot-s,tot)}) below its AED 3,421,472 total. Its "average revenue per service" column does not equal revenue ÷ services in ${bad} of ${I25.length} rows (the values look shifted between rows); the column here is recalculated.</p>`}
+function ind26Table(){const st=oppStats('cind').filter(r=>r[1].w>0);const tw=sum(st,r=>r[1].wv);
+ const rows=st.sort((a,b)=>b[1].wv-a[1].wv).map(([k,o])=>[esc(k),f0(o.wv),pct(o.wv,tw),o.acc.size,o.pairs.size,f0(o.wv/o.pairs.size)]);
+ rows.push({tot:1,c:['Total',f0(tw),'100%',sum(st,r=>r[1].acc.size),sum(st,r=>r[1].pairs.size),f0(tw/sum(st,r=>r[1].pairs.size))]});
+ return T(['Industry (client tag)','Won, AED (CRM)','Share','Accounts','Services delivered (account × service)','Average per service, AED'],rows,{nt:1})+`<p class="src">Same measures as the 2025 deck (revenue, number of services, average per service). Basis: CRM Closed Won by the client's industry tag; a service is one account buying one service line (service read from the deal name). Industry comes from the CRM account name. That is why Real Estate shows AED ${f0(((oppStats('cind').find(r=>/^Real estate/.test(r[0]))||[0,{wv:0}])[1]).wv)} here against AED ${f0(RE26)} in the Books table above: 19 clients whose Books name differs from their CRM name are still unclassified in the Books table, but are tagged in CRM. CRM is also AED 41,588 above Books in total.</p>`}
+function svcOfferedTable(){const st=oppStats('svc'),tn=sum(st,r=>r[1].n),tv=sum(st,r=>r[1].v);
+ const rows=st.map(([k,o])=>[esc(k),o.n,pct(o.n,tn),f0(o.v),pct(o.v,tv),o.w,o.l,o.o]);
+ rows.push({tot:1,c:['Total',tn,'100%',f0(tv),'100%',sum(st,r=>r[1].w),sum(st,r=>r[1].l),sum(st,r=>r[1].o)]});
+ return T(['Service (from deal name)','Deals','% of deals','Value, AED (all stages)','% of value','Won','Lost','Open'],rows,{nt:1})}
+function svcConvTable(){const st=oppStats('svc');
+ const rows=st.map(([k,o])=>[esc(k),o.w,o.l,(o.w+o.l)?Math.round(o.w/(o.w+o.l)*100)+'%':'–',f0(o.wv),f0(o.lv),o.acc.size,pct(o.wv,sum(st,r=>r[1].wv))]);
+ rows.push({tot:1,c:['Total',sum(st,r=>r[1].w),sum(st,r=>r[1].l),pct(sum(st,r=>r[1].w),sum(st,r=>r[1].w+r[1].l),0),f0(sum(st,r=>r[1].wv)),f0(sum(st,r=>r[1].lv)),'','100%']});
+ return T(['Service','Won','Lost','Win rate','Won, AED','Lost, AED','Accounts sold','Share of won AED'],rows,{nt:1})+`<p class="src">"Accounts sold" counts distinct clients with at least one Closed Won deal in that service (2025 deck: services sold by account, 131 in total). Clients buying several services appear in several rows. Retainers carry one deal per monthly invoice, so deal counts are not comparable with 2025.</p>`}
+function quoteTables(){const E=D.w.est,m={};
+ E.forEach(e=>{const k=e[5]==='Not categorised'?'Industry not classified':e[5];const o=(m[k]=m[k]||{n:0,v:0,i:0,iv:0,d:0,dv:0,x:0});o.n++;o.v+=e[3];if(e[4]==='invoiced'){o.i++;o.iv+=e[3]}else if(e[4]==='draft'){o.d++;o.dv+=e[3]}else o.x++});
+ const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n).map(([k,o])=>[esc(k),o.n,pct(o.n,E.length),f0(o.v),pct(o.v,sum(E,e=>e[3])),o.i,f0(o.iv),pct(o.i,o.n,0),o.d]);
+ const t=Object.values(m);rows.push({tot:1,c:['Total',E.length,'100%',f0(sum(E,e=>e[3])),'100%',sum(t,o=>o.i),f0(sum(t,o=>o.iv)),pct(sum(t,o=>o.i),E.length,0),sum(t,o=>o.d)]});
+ const ps=oppStats('cind');const open=DEALS.filter(d=>d.stage==='Proposal/Price Quote');const om={};open.forEach(r=>{const k=indOf(r.acct);(om[k]=om[k]||{n:0,v:0});om[k].n++;om[k].v+=r.amt});
+ const orows=Object.entries(om).sort((a,b)=>b[1].v-a[1].v).map(([k,o])=>[esc(k),o.n,f0(o.v),pct(o.v,sum(open,r=>r.amt))]);orows.push({tot:1,c:['Total',open.length,f0(sum(open,r=>r.amt)),'100%']});
+ return {q:T(['Industry (client tag)','Quotations','% of quotations','Quoted, AED incl. VAT','% of value','Became invoices','Invoiced quote value, AED','Converted','Still drafts'],rows,{nt:1}),o:T(['Industry','Deals at Proposal/Price Quote','Value, AED','% of value'],orows,{nt:1}),n:E.length,inv:sum(t,o=>o.i),dr:sum(t,o=>o.d),val:sum(E,e=>e[3])}}
+function proposalSection(){const Q=quoteTables(),pt=D.w.tasks.filter(t=>t[2]!==2&&/proposal/i.test(t[1])).length;
+ return `<h2>Proposals: how many, and for which industry</h2>
+${T(['Item','2025 (deck)','2026'],[['Pitch decks / proposals sent','218 (V1, V2 and final versions counted)',Q.n+' Zoho Books quotations; '+Q.inv+' became invoices, '+Q.dr+' are still drafts, 1 expired'],['Value of quotations, AED incl. VAT','–',f0(Q.val)],['Proposals at CRM stage Proposal/Price Quote','17 deals',OPEN.filter(d=>d.stage==='Proposal/Price Quote').length+' deals, AED '+f0(stgAED('Proposal/Price Quote'))],['Asana tasks about proposals (Fahad)','–',pt],['Service agreements signed','32','Not counted: no agreement register in CRM, Books or Asana'],['NDAs executed','4','Not counted: same reason']],{nt:1})}
+<h3>Quotations by industry, 2026</h3>${Q.q}
+<p class="src">Quotations are Zoho Books estimates. A "draft" estimate has not been accepted or invoiced. The 2025 deck did not split proposals by industry, so there is no 2025 column. Industry is the client's tag in this report.</p>
+<h3>Proposals open in CRM now, by industry</h3>${Q.o}
+<h3>2025 proposals by service (deck estimate)</h3>${T(['Service','Share of proposals that included it, 2025'],[['Social media management','85%'],['Ads management','70%'],['Branding','45%'],['PR','35%'],['Web development','30%'],['SEO','25%'],['Production','20%']],{nt:1,nk:1})}
+<p class="src">The 2025 deck estimated these frequencies because one deck often holds several services. Zoho Books estimates do not carry a service tag in this data, so 2026 cannot be split the same way.</p>`}
+function modeSection(){const M=D.w.meet,cl=M.filter(x=>purp(x[2],x[3])!=='Internal & team');
+ const c=a=>({o:a.filter(x=>x[4]==='o').length,p:a.filter(x=>x[4]==='p').length,u:a.filter(x=>x[4]==='u').length});const A=c(M),C=c(cl);
+ const r=(n,k)=>[n,A[k],pct(A[k],M.length),C[k],pct(C[k],cl.length)];
+ const rows=[r('Online (video call link)','o'),r('In person (location given)','p'),r('Not stated in the invite','u'),{tot:1,c:['Total',M.length,'100%',cl.length,'100%']}];
+ return `<h2>Mode of meetings</h2>${T(['Mode','All events','Share','Client meetings only','Share'],rows,{nt:1})}
+${T(['2025 (deck)','Meetings','Share'],[['Online','388','73.9%'],['Physical','137','26.1%'],{tot:1,c:['Total','525','100%']}],{nt:1,nk:1})}
+<p class="src">Read from each Google Calendar event: a Meet, Zoom or Teams link counts as online; a street address or place name counts as in person; events with neither are "not stated". "Client meetings only" excludes events classed Internal & team. The 2025 deck counted all 525 calendar meetings.</p>`}
+function leadConvSection(){const nb=DEALS.filter(d=>d.type==='New Business'&&/^Closed/.test(d.stage));const m={};
+ nb.forEach(d=>{const k=d.src||'Source blank';const o=(m[k]=m[k]||{w:0,wv:0,l:0,lv:0});if(d.stage==='Closed Won'){o.w++;o.wv+=d.amt}else{o.l++;o.lv+=d.amt}});
+ const L26={'Meta':96,'Abdullah Reference':80,'Fahad Reference':2,'Google Ads':3,'Referral':1};
+ const rows=Object.entries(m).sort((a,b)=>b[1].wv-a[1].wv).map(([k,o])=>[esc(k),L26[k]!=null?L26[k]:'–',o.w,f0(o.wv),o.l,f0(o.lv),pct(o.w,o.w+o.l,0)]);
+ const g=(re)=>Object.entries(m).filter(([k])=>re.test(k)).reduce((a,[k,o])=>({w:a.w+o.w,wv:a.wv+o.wv,l:a.l+o.l,lv:a.lv+o.lv}),{w:0,wv:0,l:0,lv:0});
+ const grp=[['Relationship-led (Abdullah, Fahad, Referral, Reference)',g(/Reference|Referral/),'205 leads, 81 converted'],['Paid media (Meta + Google)',g(/Meta|Google/),'150 leads, 13 converted'],['Commission agents',g(/Agent/),'34 leads, 8 converted']];
+ return `<h2>Lead source to conversion, 2026 new-business deals</h2>${T(['Lead source','Leads created','Won deals','Won, AED','Lost deals','Lost, AED','Win rate (by deal)'],rows,{nt:1})}
+${T(['Source group','Won deals','Won, AED','Lost deals','Lost, AED','Win rate','2025 deck (leads, converted)'],grp.map(([n,o,p])=>[n,o.w,f0(o.wv),o.l,f0(o.lv),pct(o.w,o.w+o.l,0),p]),{nt:1})}
+<p class="src">The 2025 deck counted converted leads. In 2026 no CRM lead is marked converted, so this table uses new-business deals decided in 2026 by the lead source on the deal. Existing-client deals are excluded. Leads and deals are different counts: do not divide one by the other.</p>`}
+function leads25Section(){return `<h2>2025 reference: leads by industry and by reply type (last year's deck)</h2>
+${T(['Industry','2025 leads','Share'],[['Services (corporate / professional)',120,'30.8%'],['Real Estate / Construction',95,'24.4%'],['Technology / IT',47,'12.1%'],['Automotive',22,'5.7%'],['Apparel / Fashion',20,'5.1%'],['Hospitality',18,'4.6%'],['F&B',16,'4.1%'],['Healthcare',2,'0.5%'],['Education',1,'0.3%'],['Unspecified',80,'20.6%'],{tot:1,c:['Total',389,'100%']}],{nt:1,nk:1})}
+${T(['Reply type','2025 leads','Share'],[['Unresponsive (called, no response)',85,'21.9%'],['Low intent / drop-off',85,'21.9%'],['Exploratory',80,'20.6%'],['Price-sensitive',46,'11.8%'],['Location curious',32,'8.2%'],['Availability / timing queries',17,'4.4%'],['Information / details requests',14,'3.6%'],['Call-back / follow-up requests',13,'3.3%'],['Pricing / budget queries',11,'2.8%'],['Location-related queries',6,'1.5%'],{tot:1,c:['Total',389,'100%']}],{nt:1,nk:1})}
+<p class="src">The deck states 389 leads on both slides and 385 on its lead-source slide. The ten industry rows actually add to 421 (108.2% in total); the reply-type rows add to 389. 2026 has no reply-type field in CRM.</p>`}
+function recSection(){const sv=Object.fromEntries(D.fy.svc.map(r=>[r[0],sum(r[1],x=>x)])),st=Object.fromEntries(oppStats('svc')),cs=D.w.tasks.filter(t=>(D.w.cats[t[2]]||'').startsWith('Case stud')).length;
+ const nre=REV26-RE26,w=(k)=>st[k]||{w:0,l:0};
+ return `<h2>What happened to the 2025 recommendations</h2>${T(['2025 recommendation','What the 2026 data shows','Direction'],[
+ ['Grow the BD team in Dubai: dedicated cold calling, lead extraction, follow-ups',`About 585 cold calls gave 1 interested lead. Team size and response times are not in this data.`,'No evidence of effect'],
+ ['Event management: full-service execution',`Event revenue AED ${f0(sv['Event management']||0)} (2025: AED 84,000). ${w('Events & activation').w} won and ${w('Events & activation').l} lost event opportunities.`,'Up'],
+ ['Recruitment services for SME and startup demand',`Staff augmentation AED ${f0(sv['Staff augmentation']||0)} from 5 deals. Staffing and recruitment opportunities: ${w('Staffing & recruitment').w} won, ${w('Staffing & recruitment').l} lost.`,'Started'],
+ ['More SEO, Meta and Google Ads for Mystic itself',`Meta leads 96 (2025: 95); Google Ads leads 3 (2025: 55). Meta ad spend AED 11.3K gave 133 leads. SEO revenue AED ${f0(sv['SEO']||0)}.`,'Meta flat, Google down'],
+ ['Concept-led proposals and industry case studies',`${D.w.est.length} quotations raised. ${cs} Asana tasks on case studies. The bundled "DM" pitch won 5%.`,'Partly'],
+ ['Diversify beyond Real Estate',`Real Estate share ${pct(RE26,REV26)} (AED ${f0(RE26)}), up from 54.7% (AED 1,871,290). All other industries: AED ${f0(nre)} (2025: AED 1,550,182).`,'Not achieved']],{nt:1})}
+<p class="src">2025 recommendations are from slides 24 to 26 of last year's deck. "Direction" describes the movement in the numbers only.</p>`}
+V.cover=()=>{const R=(n,t,f,w,s)=>[n,t,f,w,s];const A='Added 17 Dec',C='Covered',N='Not available in 2026 data';
+ const rows=[
+ R(5,'Meetings by purpose','525 meetings; Presentation 140',L('Meetings','#/meetings'),C),
+ R(7,'Mode of meetings','388 online, 137 physical',L('Meetings','#/meetings'),A+': 563 online, 23 in person, 28 not stated'),
+ R(6,'Leads and reply types','389 leads; unresponsive 85',L('CRM leads','#/crmleads'),N+' (no reply field). 2025 table added for reference'),
+ R(8,'Lead source','385 leads',L('CRM leads','#/crmleads')+' · '+L('2025 vs 2026','#/vs25'),C),
+ R(9,'Converted leads by source; source groups','Referral 20 of 56; relationship-led 81 of 205',L('CRM leads','#/crmleads'),A+' (on new-business deals; no lead is marked converted in CRM)'),
+ R(11,'Leads by industry','389 leads; Services 120',L('CRM leads','#/crmleads'),C+'; 2025 table added'),
+ R(13,'Services offered: deals by service, % of deals','318 deals; Digital marketing 135',L('Services sold','#/services'),A+' with AED'),
+ R(14,'Proposals: decks, agreements, NDAs, service mix','218 decks, 32 agreements, 4 NDAs',L('Funnel','#/funnel'),A+': 165 quotations by industry. Agreements and NDAs not counted in 2026 data'),
+ R(15,'Pipeline by CRM status, with %','318 deals; 53 open',L('Services sold','#/services')+' · '+L('Funnel','#/funnel'),C+'; AED column added'),
+ R(15,'Project status: completed, active, inactive','51 / 47 / 33 of 131',N+': no project register in CRM, Books or Asana',N),
+ R(17,'Services converted: win rate','Branding 44.0%',L('Services sold','#/services')+' · '+L('Win rates','#/winrate'),C+'; AED won and lost added'),
+ R(18,'Services converted: accounts','131 projects; DM 53',L('Services sold','#/services'),A),
+ R(19,'Services converted: amount and %','AED 3,421,472',L('Services sold','#/services')+' · '+L('Revenue','#/revenue'),C),
+ R(20,'Industry revenue, % and average per service','Real Estate AED 1,871,290 (54.7%)',L('Industries','#/industry'),C+'; full 2025 list and average per service added'),
+ R(22,'Industry: number of services delivered','Real Estate 99',L('Industries','#/industry'),A),
+ R(24,'Growth opportunities and recommendations','Team, services, lead gen, proposals, diversification',L('Plan 2027','#/plan'),A+': what the data shows for each')];
+ return `<h1>2025 deck check</h1><p class="lede">Every slide of last year's Business Development report, and where it now sits in this report.</p>
+${T(['2025 slide','Topic','2025 figure','Where in this report','Status'],rows,{num:false,nk:1})}
+<h2>Problems inside the 2025 deck</h2>${T(['Finding','Detail'],[['Service lines do not add up','Six service lines add to AED 3,420,472; the stated total is AED 3,421,472.36 (AED 1,000.36 apart).'],['Industry rows do not add up','Seventeen industry rows add to AED 3,055,245, AED 366,228 (10.7%) below the total.'],['Average per service is wrong in many rows','Recalculated on the Industries page; the printed column does not equal revenue ÷ services in '+I25.filter(r=>Math.abs(r[1]/r[2]-r[3])>=1).length+' of 17 rows.'],['Lead totals differ','385 on the lead-source slide, 389 on the reply-type slide. The industry slide states 389 but its ten rows add to 421 (percentages add to 108.2%).'],['Meeting purposes','Add to 524; the deck states 525.'],['Closed Won versus accounts','92 Closed Won deals in CRM against 131 projects in accounting: explained in the deck as CRM entry gaps.']],{num:false,nk:1})}
+<p class="src">Nothing from the 2025 deck is missing now except the items marked "Not available", which need a new field or register in CRM or Asana.</p>`};
+
 V.books=(sub,p)=>books(sub,p);
 
 
 /* ---------- Effort, proposals, quotations (from the 8 Dec report data) ---------- */
 V.winrate=()=>{const W=D.w;
- const grp=(i)=>{const m={};W.prop.forEach(p=>{if(!/Closed/.test(p[3]))return;const k0=p[i]||'Not categorised',k=k0==='Not categorised'?(i===4?'Industry not stated in deal name':'Service not stated in deal name'):k0;(m[k]=m[k]||{w:0,l:0});if(p[3]==='Closed Won')m[k].w++;else m[k].l++});return Object.entries(m).map(([k,v])=>[k,v.w,v.l,v.w+v.l?Math.round(v.w/(v.w+v.l)*100)+'%':'–']).sort((a,b)=>(b[1]+b[2])-(a[1]+a[2]))};
- const dm=W.prop.filter(p=>/Digital marketing/.test(p[5])),dmw=dm.filter(p=>p[3]==='Closed Won').length,dml=dm.filter(p=>p[3]==='Closed Lost').length;
+ const grp=(i)=>{const m={};W.prop.forEach(p=>{if(!/Closed/.test(pst(p)))return;const k0=p[i]||'Not categorised',k=k0==='Not categorised'?(i===4?'Industry not stated in deal name':'Service not stated in deal name'):k0;(m[k]=m[k]||{w:0,l:0,wv:0,lv:0});if(pst(p)==='Closed Won'){m[k].w++;m[k].wv+=p[1]||0}else{m[k].l++;m[k].lv+=p[1]||0}});return Object.entries(m).map(([k,v])=>[k,v.w,v.l,v.w+v.l?Math.round(v.w/(v.w+v.l)*100)+'%':'–',f0(v.wv),f0(v.lv)]).sort((a,b)=>(b[1]+b[2])-(a[1]+a[2]))};
+ const dm=W.prop.filter(p=>/Digital marketing/.test(p[5])),dmw=dm.filter(p=>pst(p)==='Closed Won').length,dml=dm.filter(p=>pst(p)==='Closed Lost').length;
  const opp=(k,col)=>L(esc(k),AQ('opportunities '+col+': '+k));
  return `<h1>Win rates</h1><p class="lede">Which industries and services convert, across the whole department. Read from CRM opportunity names.</p>
 <h2>Bundled "DM" pitch</h2><div class="card">${L(dm.length+' digital-marketing opportunities',AQ('opportunities service: Digital marketing (bundled DM)'))} with no single service agreed: ${dmw} won, ${dml} lost (${Math.round(dmw/(dmw+dml)*100)}% win rate). Lead with one named service and widen later.</div>
-<h2>Win rate by industry</h2>${T(['Industry','Won','Lost','Win rate'],grp(4).map(r=>[opp(r[0],'industry'),r[1],r[2],r[3]]))}
-<h2>Win rate by service</h2>${T(['Service','Won','Lost','Win rate'],grp(5).map(r=>[opp(r[0],'service'),r[1],r[2],r[3]]))}
+<h2>Win rate by industry</h2>${T(['Industry','Won','Lost','Win rate','Won, AED','Lost, AED'],grp(4).map(r=>[opp(r[0],'industry'),r[1],r[2],r[3],r[4],r[5]]))}
+<h2>Win rate by service</h2>${T(['Service','Won','Lost','Win rate','Won, AED','Lost, AED'],grp(5).map(r=>[opp(r[0],'service'),r[1],r[2],r[3],r[4],r[5]]))}
 <p class="src">Industry and service are read from the opportunity name; CRM has no clean field for either.</p>
 `};
 V.work=()=>{const W=D.w,M=W.mon;
@@ -1071,7 +1190,7 @@ TKS['Status|Leads|Share']=R=>{const g=re=>{const r=R.data.find(x=>re.test(x[0]))
 TKS['Industry|Leads|Share']=R=>{const b=R.data.find(r=>/blank/i.test(r[0]));const t=R.tot?tkNum(R.tot[1]):sum(R.data,r=>tkNum(r[1]));const d=R.data.filter(r=>!/blank/i.test(r[0])).sort((a,b)=>tkNum(b[1])-tkNum(a[1]));if(!b)return '';const tg=t-tkNum(b[1]);
  return `${b[1]} of ${t} leads (${b[2]}) have no industry. So we cannot see which industry gives the best leads. Of the ${tg} that have one, ${d[0][0]} has ${d[0][1]} (${tkPC(tkNum(d[0][1]),tg,0)}).`};
 TKS['Stage|2025|2026']=R=>{const l=R.data.find(r=>/^Leads/.test(r[0])),q=R.data.find(r=>/^Quotations/.test(r[0])),w=R.data.find(r=>/^New-business/.test(r[0]));if(!l||!q||!w)return '';const l25=tkNum(l[1]),l26=tkNum(l[2]);const ex=sum(WON.filter(d=>d.type!=='New Business'),d=>d.amt)/sum(WON,d=>d.amt);
- return `Leads fell ${tkPC(l25-l26,l25)} from 2025. In 2026 we have ${l26} leads, ${q[2]} quotations and ${w[2]} new-business wins. Existing clients bring ${(ex*100).toFixed(1)}% of won value, so most revenue does not come from new leads.`};
+ return `Leads fell ${tkPC(l25-l26,l25)} from 2025. In 2026 we have ${l26} leads, ${q[2]} quotations and ${w[2]} new-business wins. Existing clients bring ${(ex*100).toFixed(1)}% of won value (${tkAE(ex*sum(WON,d=>d.amt))}), so most revenue does not come from new leads.`};
 TKS['Purpose|Events|Share|2025']=R=>{const t=R.tot?tkNum(R.tot[1]):sum(R.data,r=>tkNum(r[1]));const i=tkRow(R,/^Internal/),np=tkRow(R,/^Client meeting/);const cf=R.data.filter(r=>/^(Discovery|Presentation|Brief|Upselling|Agreement)/.test(r[0]));
  return `Internal meetings are ${i[2]} of ${t} events (${i[1]}). Only ${sum(cf,r=>tkNum(r[1]))} (${tkPC(sum(cf,r=>tkNum(r[1])),t)}) are clear client meetings: discovery, presentation, brief, upselling, agreement. Another ${np?np[1]:0} client meetings have no purpose in the title.`};
 TKS['Month|Internal & team|Client meeting (purpose not in title)|Discovery & introduction|Presentation|Interview & recruitment|Brief & onboarding|Upselling & growth|Vendor & tool sessions|Agreement & commercial|Event']=R=>{const iv=m=>{const r=R.data.find(x=>x[0]===m);return r?tkNum(r[1]):0};const a=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug'].map(iv),b=['Sep','Oct','Nov'].map(iv);const A=sum(a,x=>x)/8,B=sum(b,x=>x)/3;
@@ -1103,13 +1222,14 @@ TKS['Objective|2026|2027 target']=R=>{const a=tkRow(R,/^New-business share/),b=t
 TKS['Option|Revenue|Per month|Wins / month|Deals to decide / month']=R=>{const a=R.data[0],b=R.data[R.data.length-1];const w=tkNum(b[3])/tkNum(a[3])-1,d=tkNum(b[4])/tkNum(a[4])-1;
  return `To match 2026 we need ${a[3]} wins and ${a[4]} closed deals a month. To match 2025 we need ${b[3]} and ${b[4]} (${tkSP(w*100)} wins, ${tkSP(d*100)} closed deals).`};
 TKS['Channel|Rule']=R=>{const w=tkRow(R,/^WhatsApp/),g=tkRow(R,/^Government/);return `${R.data.length} rules for 2027.${w&&g?` Two have a monthly limit: WhatsApp (${w[1].replace(/ a month.*/,'').replace(/^Up to /,'up to ')}) and tenders (${g[1].replace(/ a month.*/,'').toLowerCase()}).`:''}`};
+TKS['Stage|Deals|Share|Value, AED']=tkStages;TKS['CRM stage|Deals|Value, AED']=tkStages;TKS['Industry|Won|Lost|Win rate|Won, AED|Lost, AED']=TKS['Industry|Won|Lost|Win rate'];TKS['Service|Won|Lost|Win rate|Won, AED|Lost, AED']=TKS['Service|Won|Lost|Win rate'];
 function tkGeneric(R){const d=R.data;if(d.length<2)return '';for(let j=1;j<R.h.length;j++){if(/%|rate|share|avg|date/i.test(R.h[j]))continue;const v=d.map(r=>tkNum(r[j]));if(v.some(x=>x==null))continue;const t=sum(v,x=>x);if(!(t>0))continue;const k=v.indexOf(Math.max(...v));return `${d[k][0]} is the largest: ${f0(v[k])} (${tkPC(v[k],t)} of ${f0(t)}).`}return ''}
 function autoTake(root){
  root.querySelectorAll('.tk.auto').forEach(x=>x.remove());
  let g='';try{g=GRP(parse().tab).id}catch(e){}
  if(g!=='dept')return;
  const tbs=[...root.querySelectorAll('table')];const cache=[];const sib=i=>cache[i]||(cache[i]=tkParse(tbs[i]));
- tbs.forEach((tb,i)=>{if(tb.closest('#livebox,details,.a,#bk'))return;
+ tbs.forEach((tb,i)=>{if(tb.closest('#livebox,details,.a,#bk')||tb.dataset.notk)return;
   const R=sib(i);R.sib=sib;R.i=i;let t='';
   try{t=(TKS[R.sig]||tkGeneric)(R)||''}catch(e){console.warn('takeaway',R.sig,e);t=''}
   if(!t)return;
@@ -1128,13 +1248,39 @@ function route(){
  if(t==='books'){v.innerHTML=`<div class="part p-${G.id}"><b>Part ${G.n}</b> · ${G.name}<span>${G.sub}</span></div>`+books(sub,p);({invoices:renderInvoices,deals:renderDeals,clients:renderClients,trails:renderTrails,leads:renderLeads,logs:renderLogs,props:renderProps,asana:renderAsana,quotes:renderQuotes,ask:renderAsk}[sub]||renderInvoices)(p)}
  else{v.innerHTML=`<div class="part p-${G.id}"><b>Part ${G.n}</b> · ${G.name}<span>${G.sub}</span></div>`+V[t]();if(t==='plan')calc();autolink(v)}
  document.title=`${(TABS.find(x=>x[0]===t)||[])[1]||'Overview'} · Mystic BD Annual Report 2026`;
- window.scrollTo(0,0);if(typeof paintLive==='function')paintLive();
+ window.scrollTo(0,0);if(window.__showHdr)window.__showHdr();if(typeof paintLive==='function')paintLive();
 }
 function autolink(root){root.querySelectorAll('tr').forEach(tr=>{if(tr.querySelector('a[href^="#/"]'))tr.classList.add('lk')})}
 document.addEventListener('click',e=>{const a=e.target.closest('a.act');if(a){e.preventDefault();if(a.dataset.rv){const r=$('#rv');r.value=a.dataset.rv;r.dispatchEvent(new Event('input'))}const c=$('#calc');if(c)c.scrollIntoView({behavior:'smooth',block:'center'});return}
  if(e.target.closest('a,button,input,select,summary,label,textarea'))return;const tr=e.target.closest('tr.lk');if(tr){const l=tr.querySelector('a[href^="#/"]:not(.act)');if(l)location.hash=l.getAttribute('href')}});
 function calc(){const g=id=>+$('#'+id).value;const u=()=>{const w=g('rv')*g('ns')/100/12/g('ad'),d=w/(g('wr')/100);$('#calc').innerHTML=`Per month AED <b>${f0(g('rv')/12)}</b> · new-business wins <b>${w.toFixed(1)}</b> · deals to decide <b>${Math.round(d)}</b>`};['rv','ns','ad','wr'].forEach(id=>$('#'+id).addEventListener('input',u));u()}
-$('#gsf').onsubmit=e=>{e.preventDefault();const v=$('#gs').value.trim();if(v)location.hash='#/books/ask?q='+encodeURIComponent(v)};
+/* ---- Ask Claude (calls /api/ask; falls back to the built-in search when Claude is not connected) ---- */
+const CLQ={hist:[],busy:false};
+function md(t){let h=esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');const L=h.split('\n');let o='',ul=false,tb=[];
+ const fl=()=>{if(ul){o+='</ul>';ul=false}if(tb.length){const rows=tb.filter(r=>!/^\|\s*:?-{2,}/.test(r)).map(r=>r.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()));o+='<table>'+rows.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')+'</table>';tb=[]}};
+ for(const l of L){if(/^\s*\|/.test(l)){if(ul){o+='</ul>';ul=false}tb.push(l.trim());continue}fl();const b=l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)$/);if(b){if(!ul){o+='<ul>';ul=true}o+='<li>'+b[1]+'</li>'}else if(/^#{1,4}\s/.test(l))o+='<h4>'+l.replace(/^#+\s/,'')+'</h4>';else if(l.trim())o+='<p>'+l+'</p>'}
+ fl();return o}
+function clOpen(){$('#clp').hidden=false;$('#clq').focus()}
+function clAdd(q){const b=$('#clb');const d=document.createElement('div');d.innerHTML=`<div class="cq">${esc(q)}</div><div class="ca">Thinking…</div>`;b.appendChild(d);b.scrollTop=b.scrollHeight;return d.querySelector('.ca')}
+async function askClaude(q){q=q.trim();if(!q||CLQ.busy)return;clOpen();const el=clAdd(q);CLQ.busy=true;
+ const local=why=>{let h='';try{h=/commission|salary|incentive/i.test(q)?'<p>This question is not covered in this report.</p>':ask(q)}catch(e){h='<p>No built-in answer for that question.</p>'}el.innerHTML=`<div class="note">${why} Showing the built-in search instead; it only knows tables in this file.</div>`+h;autolink(el)};
+ try{
+  if(location.protocol==='file:'){local('Claude needs the deployed site.');return}
+  const r=await fetch('/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q,history:CLQ.hist.slice(-3)})});
+  let j={};try{j=await r.json()}catch(e){}
+  if(r.status===501){local('Claude is not connected on this site yet: the owner must add ANTHROPIC_API_KEY in Vercel.');return}
+  if(!r.ok||!j.answer){local(j.error?('Claude could not answer: '+esc(j.error)+'.'):'Claude could not answer just now.');return}
+  el.innerHTML=md(j.answer);CLQ.hist.push({q,a:j.answer.slice(0,1500)});autolink(el)
+ }catch(e){local('Claude could not be reached.')}finally{CLQ.busy=false;$('#clb').scrollTop=$('#clb').scrollHeight}}
+$('#cqf').onsubmit=e=>{e.preventDefault();const v=$('#cq').value;$('#cq').value='';askClaude(v)};
+$('#clf').onsubmit=e=>{e.preventDefault();const v=$('#clq').value;$('#clq').value='';askClaude(v)};
+$('#clx').onclick=()=>{$('#clp').hidden=true};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#clp').hidden=true});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-cq]');if(a){e.preventDefault();askClaude(a.dataset.cq)}const l=e.target.closest('#clp a[href^="#/"]');if(l)$('#clp').hidden=true});
+/* ---- top bars hide on scroll down, return on scroll up ---- */
+(()=>{const h=document.querySelector('header');let last=scrollY,acc=0;const set=v=>{h.classList.toggle('hide',v);document.body.classList.toggle('hdr-hidden',v)};
+ addEventListener('scroll',()=>{const y=scrollY,d=y-last;last=y;if(d*acc<0)acc=0;acc+=d;if(y<90||acc<-24)set(false);else if(acc>24&&y>140&&!h.matches(':focus-within'))set(true)},{passive:true});
+ $('#mnu').onclick=()=>{set(false)};window.__showHdr=()=>{acc=0;set(false)}})();
 
 /* ---------- live data layer (Vercel /api functions) ---------- */
 const LIVE={},LIVE_SRC=['books','crm','calendar','asana'];

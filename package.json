@@ -6,7 +6,10 @@
   "scripts": {
     "build": "node build.js",
     "build:board": "node build.js --board",
-    "test": "node test/api.test.js"
+    "test": "node test/api.test.js && node test/ask.test.js",
+    "knowledge": "python3 tools/make-knowledge.py"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

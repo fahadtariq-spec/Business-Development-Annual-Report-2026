@@ -16,6 +16,13 @@ Static report (`public/index.html`, built from `data/`) plus four read-only API 
 4. Add the environment variables from `.env.example` (Project > Settings > Environment Variables). Missing ones just disable that source.
 5. Deploy. Open `/api/books`, `/api/crm`, `/api/calendar`, `/api/asana` once while logged in. A JSON answer means the source works; `{"error":"Not configured: ..."}` names the missing variable.
 
+## Claude search bar (api/ask.js)
+- The header search sends each question to `/api/ask`, which calls the Anthropic Messages API with the report text (`data/knowledge.txt`) plus CSV tables of deals, invoices and quotations from `data/data.json`.
+- Add `ANTHROPIC_API_KEY` in Vercel (optional `ANTHROPIC_MODEL`, default `claude-sonnet-5-5`; `ASK_RATE_PER_10MIN`, default 20). Without the key the endpoint answers 501 and the page falls back to the built-in search.
+- **Cost and exposure:** every question spends your API credits. Keep Deployment Protection on; the same-origin check and rate limit are only a soft guard.
+- After changing the template or data run `node build.js && npm run knowledge` (needs Playwright) so `data/knowledge.txt` matches the pages. The script refuses to write text containing salary, commission, password or phone patterns.
+- Tested offline with a mocked API (`npm test`); never tested with a real key.
+
 ## Credentials (all read-only; I have none of them and none are in these files)
 | Source | What to create | Scope |
 |---|---|---|

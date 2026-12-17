@@ -1,0 +1,1030 @@
+===== PAGE: overview =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Business Development Annual Report 2026
+
+Existing clients and one referral source carry the business. 2027 needs a second source of new clients and a cleaner pipeline.
+
+AED 2.43M
+Invoiced this year, ex-VAT. 71% of 2025
+Open →
+22.0%
+of the July–December budget invoiced: AED 1,024,605 of AED 4,663,314
+Open →
+7.9%
+of won value is new business: AED 194,586 of 2,475,452 (40 wins)
+Open →
+AED 1.44M
+Open pipeline, 49 deals
+Open →
+29.2% | 25.2%
+New-business win rate: by deal | by account
+Open →
+80.1%
+of won value from one lead source: AED 1,982,413
+Open →
+133 leads
+from AED 11.3K of Meta ads
+Open →
+~585 calls
+cold calls made; 1 interested lead
+Open →
+TAKEAWAY Revenue is 71% of 2025 (AED 987,609 less). New business is only 7.9% of won value. One source (Abdullah Reference) brings 80%. Al Hamra has AED 1.01M of the AED 1.44M open pipeline (70.1%).
+Cash
+AED 2.40M
+Collected, incl. VAT
+Open →
+AED 149K
+Still owed, 40 invoices, incl. VAT
+Open →
+AED 42K
+CRM Closed Won is higher than Books, ex-VAT
+Open →
+TAKEAWAY Customers paid AED 2,399,731. That is 94.2% of the AED 2,548,490 billed. AED 148,759 (5.8%) is unpaid on 40 invoices. CRM shows AED 41,588 (1.7%) more than Books.
+Before 22 Dec: decide on the MBRAH tender and set the 2027 revenue target.
+Go to
+Revenue
+Monthly invoices, budget, 2025 comparison.
+Sources & clients
+Where won work came from.
+Outreach & ads
+Calls, WhatsApp, Meta ads, tenders, AI offer.
+Pipeline
+Open deals and meetings.
+Win rates
+Which industries and services convert.
+Fahad's report (part 2)
+Credited revenue, effort and leads.
+Lost deals
+What we lost and why.
+Plan 2027
+Targets and decisions.
+Open Books (part 3)
+Every invoice and deal. Ask a question.
+
+===== PAGE: vs25 =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+2025 vs 2026
+
+Revenue fell 28.9% on the same ex-VAT basis. Real Estate still carries more than half of it, and the lead pool is half the size.
+
+AED 2.43M
+2026 invoiced ex-VAT. 2025: AED 3.42M
+Open →
+-28.9%
+revenue change on 2025
+Open →
+184 vs 385
+leads logged in CRM
+Open →
+57% vs 55%
+Real Estate share, 2026 vs 2025
+Open →
+Headline comparison
+MEASURE	2025	2026	CHANGE	CHANGE %
+Invoiced revenue, ex-VAT (AED)	3,421,472	2,433,864	−987,609	-28.9%
+Real Estate share of revenue	54.7% · AED 1,871,290	57.0% · AED 1,386,345	−484,945	
+Leads logged in CRM	385	184	−201	-52.2%
+Calendar meetings, all types	525	614	+89	17.0%
+Proposals / pitch decks sent	218 (deck count)	165 Books quotations	−53	-24.3%
+Clients invoiced	131 projects	56 clients		different basis
+Closed Won in CRM	92 deals	483 deals		not comparable: 2026 has one deal per invoice
+Pipeline: open deals at year end	53 (Negotiation 30, Proposal 17, Discovery 6)	49 (see Pipeline)		
+TAKEAWAY Revenue is down AED 987,609 (−28.9%) from 2025. Leads are down 201 (−52.2%). Leads changed more than revenue.
+Read this before presenting: 2025 figures are copied from last year's report deck; 2026 figures come from Zoho Books, Zoho CRM and Google Calendar. CRM won counts differ: 2025 counted one deal per project, 2026 records one Closed Won deal per invoice. Compare revenue, leads and sources. Do not compare deal counts.
+Revenue by service
+SERVICE LINE	2025 (AED)	2026 (AED, CRM CLOSED WON)	CHANGE	2026 SHARE
+Digital marketing	1,458,230	1,368,739	−89,491	55.3%
+Branding	612,480	129,932	−482,548	5.2%
+PR	508,740	326,043	−182,698	13.2%
+Video	482,910	160,149	−322,761	6.5%
+Events	84,000	133,400	+49,400	5.4%
+Operational & other	274,112	357,189	+83,077	14.4%
+Total	3,420,472	2,475,452	−945,020	100%
+TAKEAWAY 4 of 6 service lines earned less. Together they lost AED 1.08M. Branding fell the most: AED 482,548. 2 grew by AED 132,477.
+
+2026 service lines are CRM Closed Won values by service tag (AED 2,475,452, which is AED 41,588 above Books; see Revenue). They are mapped as: Digital marketing = social media + ad management fees + personal profile + WhatsApp; Branding = Design (an assumption); Operational & other = printing, SEO, website, staff augmentation and untagged back-entries. 2025 categories are as printed in last year's deck.
+
+Lead sources
+LEAD SOURCE	2025 LEADS	2026 LEADS	CHANGE
+Meta	95	96	+1
+Google Ads	55	3	−52
+Abdullah Reference	80	80	0
+Fahad Reference	44	2	−42
+Referral / Reference	81	1	−80
+Commission agents	30	0	−30
+Website	0	2	+2
+Total	385	184	
+TAKEAWAY Leads fell by 201 (−52.2%). Three sources caused 174 of the fall: Referral / Reference, Google Ads, Fahad Reference. Meta: 96 now, 95 in 2025.
+
+2025 "Referral / Reference" combines Referral 56 and Fareeha Reference 25. 2026 CRM has no commission-agent source and 12 leads tagged only "Reference". Fahad Reference fell from 44 to 2, while 12 leads carry only the plain tag Reference. Part of the drop may be tagging rather than effort; confirm in CRM.
+
+Meetings by purpose
+PURPOSE	2025	2026
+Presentation	140	21
+Discovery & introduction	103	34
+Upselling & growth	90	10
+Interview & recruitment	70	21
+Internal & team	69	320
+Brief & onboarding	31	14
+Event	6	6
+Agreement & commercial	0	6
+Vendor	15	9
+Client meeting, purpose not in title	0	173
+Total	524	614
+TAKEAWAY Internal meetings were 13% of all meetings in 2025 and 52% in 2026. Without them: 455 meetings in 2025, 294 in 2026 (−35.4%).
+
+2026 purposes come from keywords in the calendar title; 173 client meetings carry no purpose word in the title. 15 calendar entries with no attendees and no purpose (or that were not real meetings) were removed. The 2025 purposes add to 524 against a stated 525. See the Meetings page for the method.
+
+Industries
+INDUSTRY	2025 (AED)	2026 (AED)	CHANGE
+Real estate	1,871,290	1,386,345	−484,945
+F&B and FMCG	433,405	88,854	−344,551
+Health and wellbeing / clinics	159,600	1,000	−158,600
+Manufacturing	254,470	0	−254,470
+TAKEAWAY All 4 industries earned less. Total drop: AED 1.24M. Real estate fell the most: AED 484,945. Manufacturing is now AED 0.
+
+2026 industries are the client tags in this report; 2025 uses the deck's own groups. Only the four lines that exist in both years are shown. Full 2026 split is on the Industries page.
+
+Sources: 2025 Business Development Annual Report; Zoho Books invoices ex-VAT; Zoho CRM Leads and Deals; Google Calendar. The 2025 deck's six service lines add to AED 3,420,472 against its headline of AED 3,421,472: a AED 1,000 gap inside last year's report.
+
+===== PAGE: cover =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+2025 deck check
+
+Every slide of last year's Business Development report, and where it now sits in this report.
+
+2025 SLIDE	TOPIC	2025 FIGURE	WHERE IN THIS REPORT	STATUS
+5	Meetings by purpose	525 meetings; Presentation 140	Meetings	Covered
+7	Mode of meetings	388 online, 137 physical	Meetings	Added 17 Dec: 563 online, 23 in person, 28 not stated
+6	Leads and reply types	389 leads; unresponsive 85	CRM leads	Not available in 2026 data (no reply field). 2025 table added for reference
+8	Lead source	385 leads	CRM leads · 2025 vs 2026	Covered
+9	Converted leads by source; source groups	Referral 20 of 56; relationship-led 81 of 205	CRM leads	Added 17 Dec (on new-business deals; no lead is marked converted in CRM)
+11	Leads by industry	389 leads; Services 120	CRM leads	Covered; 2025 table added
+13	Services offered: deals by service, % of deals	318 deals; Digital marketing 135	Services sold	Added 17 Dec with AED
+14	Proposals: decks, agreements, NDAs, service mix	218 decks, 32 agreements, 4 NDAs	Funnel	Added 17 Dec: 165 quotations by industry. Agreements and NDAs not counted in 2026 data
+15	Pipeline by CRM status, with %	318 deals; 53 open	Services sold · Funnel	Covered; AED column added
+15	Project status: completed, active, inactive	51 / 47 / 33 of 131	Not available in 2026 data: no project register in CRM, Books or Asana	Not available in 2026 data
+17	Services converted: win rate	Branding 44.0%	Services sold · Win rates	Covered; AED won and lost added
+18	Services converted: accounts	131 projects; DM 53	Services sold	Added 17 Dec
+19	Services converted: amount and %	AED 3,421,472	Services sold · Revenue	Covered
+20	Industry revenue, % and average per service	Real Estate AED 1,871,290 (54.7%)	Industries	Covered; full 2025 list and average per service added
+22	Industry: number of services delivered	Real Estate 99	Industries	Added 17 Dec
+24	Growth opportunities and recommendations	Team, services, lead gen, proposals, diversification	Plan 2027	Added 17 Dec: what the data shows for each
+Problems inside the 2025 deck
+FINDING	DETAIL
+Service lines do not add up	Six service lines add to AED 3,420,472; the stated total is AED 3,421,472.36 (AED 1,000.36 apart).
+Industry rows do not add up	Seventeen industry rows add to AED 3,055,245, AED 366,228 (10.7%) below the total.
+Average per service is wrong in many rows	Recalculated on the Industries page; the printed column does not equal revenue ÷ services in 12 of 17 rows.
+Lead totals differ	385 on the lead-source slide, 389 on the reply-type slide. The industry slide states 389 but its ten rows add to 421 (percentages add to 108.2%).
+Meeting purposes	Add to 524; the deck states 525.
+Closed Won versus accounts	92 Closed Won deals in CRM against 131 projects in accounting: explained in the deck as CRM entry gaps.
+
+Nothing from the 2025 deck is missing now except the items marked "Not available", which need a new field or register in CRM or Asana.
+
+===== PAGE: revenue =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Revenue
+
+Invoiced revenue from Zoho Books, ex-VAT.
+
+Invoiced by month (AED thousand)
+349
+Jan
+347
+Feb
+157
+Mar
+121
+Apr
+211
+May
+224
+Jun
+138
+Jul
+241
+Aug
+197
+Sep
+228
+Oct
+150
+Nov
+71
+Dec*
+TAKEAWAY Jan–Feb averaged AED 348K a month. Mar–Nov averaged AED 185K (−46.8%). Best month: Jan (AED 349K). Lowest full month: Apr (AED 121K).
+
+*Dec is 1–15 Dec. Click a bar for that month's invoices.
+
+How the total is built
+	MEASURE	AED
+A	Books invoices (381), incl. VAT	2,548,490.15
+B	Invoiced ex-VAT (tax-exclusive amount on each invoice)	2,433,863.58
+C	Still owed (40 invoices), incl. VAT	148,759.37
+D	Collected, incl. VAT (A − C)	2,399,730.78
+E	CRM Closed Won (482 deals with an amount)	2,475,451.62
+F	Gap (E − B), 1.7%	41,588.04
+TAKEAWAY Customers paid AED 2,399,731. That is 94.2% of the AED 2,548,490 billed. They still owe AED 148,759 (5.8%). CRM shows AED 41,588 (1.7%) more than Books.
+Why CRM is higher by AED 41,588.04 (no record changed): matched client by client, Books against CRM Closed Won, ex-VAT. Toro +15,325: three CRM Interra SMM deals of 5,000 (5 Oct, 5 Nov, 5 Dec) have no Books invoice under Toro; 325 is still unmatched. AA HMB +10,000: SMM deal with no invoice. Zedor +4,999.99: SEO 5,000 on 15 Oct may be a duplicate. NAR +4,996.10. Eat Repeat +4,500: deal dates and invoice dates differ. Skyline IST +2,500: CRM 5,000, invoice 2,500. Mirha +63.07 is rounding. Newbury −796.12: an invoice with no CRM deal (the same amount sits in CRM as a Nar ads deal). Every other client matches within AED 1. The 19 VAT-exempt invoices (Dubai Data, SSL, five Toro) are counted at their exact amounts, which closed the Dubai Data and SSL differences.
+Budget against actual
+MONTH, 2026	BUDGET, AED	ACTUAL, AED	% OF BUDGET
+July	424,500	138,148	33%
+August	528,500	240,591	46%
+September	740,477	197,306	27%
+July–September	1,693,477	576,045	34%
+October	956,961	228,132	24%
+November	1,031,069	149,691	15%
+December, to 15 Dec	981,807	70,737	7% (half month)
+October to 15 Dec	2,969,837	448,560	15%
+Total, July to 15 Dec	4,663,314	1,024,605	22.0%
+TAKEAWAY We invoiced AED 1,024,605. That is 22.0% of the AED 4,663,314 budget. July–September reached 34%. October to 15 Dec reached 15%.
+
+July–December budget AED 4.66M; AED 1.02M (22.0%) invoiced to 15 Dec. The budget file covers Jul–Dec only. The by-service table below comes from the sales workbook (July–September AED 576,241); the monthly table above comes from Books invoices (AED 576,045). The AED 196 difference is not yet explained.
+
+July–September by service
+SERVICE	JUL–SEP BUDGET	JUL–SEP ACTUAL	% ACHIEVED
+Social Media Management	485,000	311,386	64%
+PR Services	470,000	36,342	8%
+Printing and Production	190,000	49,310	26%
+Event Management	175,000	58,400	33%
+Videography	105,000	19,418	18%
+SEO	66,000	19,500	30%
+Website Development	56,000	12,000	21%
+Design	55,000	36,768	67%
+Staff Augmentation	46,000	4,500	10%
+Ad Management Fees	44,000	27,617	63%
+Domain Hosting	1,477	1,000	68%
+Total	1,693,477	576,241	34%
+TAKEAWAY Social Media Management is 54.0% of the AED 576,241 earned. Only 4 of 11 services reached half of their budget. Biggest gap: PR Services, AED 433,658 below budget.
+Services sold, full year (CRM Closed Won, AED ex-VAT)
+
+Each deal counted once under its main service tag in Zoho CRM, by closing date, 1 Jan–15 Dec 2026 (483 deals). Retainers appear once per monthly invoice.
+
+SERVICE	JAN	FEB	MAR	APR	MAY	JUN	JUL	AUG	SEP	OCT	NOV	DEC	FULL YEAR	DEALS
+Social media management	143,500	127,607	121,012	77,500	85,000	100,250	107,500	103,100	91,000	87,500	85,000	37,000	1,165,969	214
+PR	61,423	35,000	1,800	0	56,025	21,000	4,300	7,650	23,642	101,003	1,500	12,700	326,043	36
+Videography	31,100	76,840	762	11,229	6,150	0	3,600	1,800	13,768	700	14,200	0	160,149	28
+Ad management fees	39,501	31,020	7,591	4,896	7,221	5,057	7,307	9,599	14,384	8,303	8,130	8,667	151,675	74
+Event management	56,000	0	0	0	0	0	0	58,400	0	0	19,000	0	133,400	3
+Design	7,000	25,299	6,500	18,000	32,700	8,258	5,875	11,000	15,300	0	0	0	129,932	31
+Printing & production	0	0	0	0	0	66,250	0	30,780	18,530	9,600	0	4,370	129,530	18
+SEO	5,000	5,000	5,000	2,500	2,500	2,500	5,000	5,000	5,000	23,564	16,500	8,000	85,564	33
+Website development	5,500	9,976	15,000	2,400	15,000	2,500	0	4,000	9,920	6,000	0	0	70,296	25
+Personal profile management	0	8,000	0	4,762	4,762	4,762	4,762	4,762	4,762	8,762	4,762	0	50,095	10
+Staff augmentation	0	17,900	0	0	1,500	13,400	0	4,500	0	5,000	0	0	42,300	5
+Books back-entries (no service tag)	0	9,999	0	0	0	0	0	4,500	0	5,000	5,000	5,000	29,499	5
+WhatsApp / other	0	0	0	0	0	0	0	0	1,000	0	0	0	1,000	1
+Total	349,024	346,641	157,665	121,287	210,858	223,977	138,344	245,091	197,306	255,432	154,092	75,737	2,475,452	483
+TAKEAWAY Social media management is 47.1% of the total (AED 2.48M). The top 3 services make 66.7%. Closed Won by period: Jan–Mar AED 853,330, Apr–Jun AED 556,122, Jul–Sep AED 580,741, Oct to 15 Dec AED 485,261. Social media has 214 of the 483 deals.
+Services invoiced, Jan–Sep (Zoho Books, ex-VAT)
+
+From the actual-vs-budget workbook. Books invoices by service line; Oct–Dec by service is not in that file, so use the table above for the full year.
+
+SERVICE	JAN	FEB	MAR	APR	MAY	JUN	JUL	AUG	SEP	JAN–SEP
+Social media management	139,000	131,107	116,512	78,416	85,262	100,512	107,762	107,862	95,762	962,194
+PR	59,923	44,999	1,800	0	56,025	21,000	4,300	7,650	24,392	220,089
+Design	9,000	25,299	6,500	18,000	32,700	8,000	5,875	11,000	19,893	136,267
+Videography	32,600	76,840	762	10,575	6,150	0	3,600	1,800	14,018	146,345
+Ad management fees	39,501	31,020	7,591	4,896	7,221	5,057	7,307	9,599	10,711	122,903
+Printing & production	0	0	0	0	0	66,508	0	30,780	18,530	115,818
+Event management	56,000	0	0	0	0	0	0	58,400	0	114,400
+SEO	9,500	9,500	9,500	7,000	7,000	7,000	9,500	5,000	5,000	69,000
+Website development	1,500	8,500	15,000	2,400	15,000	2,500	0	4,000	8,000	56,900
+Staff augmentation	0	17,900	0	0	1,500	13,400	0	4,500	0	37,300
+Domain hosting	2,000	1,476	0	0	0	0	0	0	1,000	4,476
+Total	349,024	346,641	157,665	121,287	210,858	223,977	138,344	240,591	197,306	1,985,692
+TAKEAWAY Social media management is 48.5% of the total (AED 1.99M). The top 3 services make 66.9%. Invoiced by period: Jan–Mar AED 853,330, Apr–Jun AED 556,122, Jul–Sep AED 576,241.
+Versus 2025
+AED 3.42M
+2025 net revenue, as reported
+Open →
+AED 2.43M
+2026 invoiced ex-VAT, to 15 Dec
+Open →
+−AED 0.99M
+28.9% lower, before late-December invoices
+Open →
+TAKEAWAY 2026 is 71.1% of 2025 (AED 987,609 less). But 2026 has only 11.5 months so far. Per month: AED 211,640 now, AED 285,123 in 2025 (−25.8%).
+
+2025 counted 92 Closed Won deals; 2026 records one deal per invoice. Compare revenue, not deal counts.
+
+===== PAGE: industry =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Industries
+
+Real Estate brings 57% of revenue from 18 clients. Every other industry is small.
+
+AED 1,386,345
+Real Estate invoiced ex-VAT
+Open →
+57.0%
+of 2026 revenue: AED 1,386,345 of 2,433,864 (2025: 54.7%, AED 1,871,290)
+Open →
+10 industries
+tagged on clients; one group not yet classified
+Open →
+Revenue by industry, 2026
+INDUSTRY	REVENUE (AED, EX-VAT)	SHARE	CLIENTS	INVOICES	REVENUE PER CLIENT
+Real estate & development	1,386,345	57.0%	18	178	77,019
+Industry not classified	455,626	18.7%	19	90	23,980
+Hospitality & leisure	140,012	5.8%	3	25	46,671
+Technology & data	132,134	5.4%	2	15	66,067
+Beauty & personal care	99,193	4.1%	1	12	99,193
+F&B & FMCG	88,854	3.7%	4	25	22,214
+Professional services	80,150	3.3%	4	24	20,038
+Automotive & rental	32,900	1.4%	1	4	32,900
+Retail & e-commerce	12,250	0.5%	2	4	6,125
+Events & media	5,400	0.2%	1	3	5,400
+Healthcare & clinics	1,000	0.0%	1	1	1,000
+Total	2,433,864	100%	56	381	43,462
+TAKEAWAY Real estate & development brings 57.0% of revenue. It has 18 of 56 clients. Each client pays AED 77,019 on average, against AED 43,462 for all. Next is Industry not classified at 18.7%. Together: 75.7%.
+
+Built from 381 non-draft Books invoices matched to client industry tags: total AED 2,433,863.58 equals the Books total. "Industry not classified" holds 19 clients that need an industry tag in CRM.
+
+Services delivered and average revenue per service, 2026
+INDUSTRY (CLIENT TAG)	WON, AED (CRM)	SHARE	ACCOUNTS	SERVICES DELIVERED (ACCOUNT × SERVICE)	AVERAGE PER SERVICE, AED
+Real estate & development	1,593,626	64.4%	22	70	22,766
+Hospitality & leisure	231,958	9.4%	5	11	21,087
+F&B & FMCG	165,354	6.7%	7	11	15,032
+Technology & data	132,134	5.3%	2	8	16,517
+Industry not classified	103,000	4.2%	4	8	12,875
+Beauty & personal care	99,193	4.0%	1	7	14,170
+Professional services	97,875	4.0%	6	11	8,898
+Automotive & rental	32,900	1.3%	1	2	16,450
+Retail & e-commerce	12,250	0.5%	3	3	4,083
+Events & media	5,400	0.2%	1	1	5,400
+Healthcare & clinics	1,000	0.0%	1	1	1,000
+Fitness, facilities & services	762	0.0%	1	1	762
+Total	2,475,452	100%	54	134	18,474
+TAKEAWAY Real estate & development is the largest: 1,593,626 (64.4% of 2,475,452).
+
+Same measures as the 2025 deck (revenue, number of services, average per service). Basis: CRM Closed Won by the client's industry tag; a service is one account buying one service line (service read from the deal name). Industry comes from the CRM account name. That is why Real Estate shows AED 1,593,626 here against AED 1,386,345 in the Books table above: 19 clients whose Books name differs from their CRM name are still unclassified in the Books table, but are tagged in CRM. CRM is also AED 41,588 above Books in total.
+
+2025 industry split, all industries (last year's deck)
+INDUSTRY (2025 DECK)	REVENUE, AED	SHARE OF AED 3,421,472	SERVICES DELIVERED	AVERAGE PER SERVICE (REVENUE ÷ SERVICES)	AVERAGE PRINTED IN DECK	CHECK
+Real Estate	1,871,290	54.7%	99	18,902	18,901	ok
+F&B	276,005	8.1%	15	18,400	25,447	differs
+Manufacturing	254,470	7.4%	10	25,447	18,400	differs
+Health Wellbeing	159,600	4.7%	6	26,600	26,600	ok
+FMCG	157,400	4.6%	4	39,350	39,350	ok
+Consulting	82,405	2.4%	13	6,339	6,339	ok
+Distribution	20,416	0.6%	5	4,083	5,962	differs
+Healthcare	15,881	0.5%	5	3,176	16,100	differs
+Appliances	48,300	1.4%	3	16,100	14,700	differs
+Author / Publishing	44,100	1.3%	3	14,700	3,325	differs
+Travel & Tourism	41,737	1.2%	7	5,962	3,176	differs
+Services	39,900	1.2%	12	3,325	4,083	differs
+Retail	26,250	0.8%	2	13,125	13,125	ok
+Automotive	3,003	0.1%	2	1,502	4,200	differs
+Hospitality	1,888	0.1%	2	944	2,100	differs
+Fashion / Apparel	8,400	0.2%	2	4,200	1,502	differs
+Government	4,200	0.1%	2	2,100	944	differs
+Total of the rows	3,055,245	89.3%	192			
+
+The 2025 deck's industry rows add to AED 3,055,245, which is AED 366,228 (10.7%) below its AED 3,421,472 total. Its "average revenue per service" column does not equal revenue ÷ services in 12 of 17 rows (the values look shifted between rows); the column here is recalculated.
+
+===== PAGE: services =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Services sold
+
+Digital marketing (social media, ads, personal profile) is 55% of 2026 revenue. It was 43% in 2025.
+
+Revenue by service line, 2026 vs 2025
+SERVICE LINE	2025 (AED)	2026 (AED, CRM CLOSED WON)	CHANGE	2026 SHARE
+Digital marketing	1,458,230	1,368,739	−89,491	55.3%
+Branding	612,480	129,932	−482,548	5.2%
+PR	508,740	326,043	−182,698	13.2%
+Video	482,910	160,149	−322,761	6.5%
+Events	84,000	133,400	+49,400	5.4%
+Operational & other	274,112	357,189	+83,077	14.4%
+Total	3,420,472	2,475,452	−945,020	100%
+TAKEAWAY 4 of 6 service lines earned less. Together they lost AED 1.08M. Branding fell the most: AED 482,548. 2 grew by AED 132,477.
+
+2026 service lines are CRM Closed Won values by service tag (AED 2,475,452, which is AED 41,588 above Books; see Revenue). They are mapped as: Digital marketing = social media + ad management fees + personal profile + WhatsApp; Branding = Design (an assumption); Operational & other = printing, SEO, website, staff augmentation and untagged back-entries. 2025 categories are as printed in last year's deck.
+
+Full-year revenue by service, month by month
+Open the Revenue page for the monthly service table
+CRM deals by stage (all 688 deals)
+STAGE	DEALS	SHARE	VALUE, AED
+Closed Won	483	70.2%	2,475,452
+Closed Lost	156	22.7%	1,669,940
+Proposal/Price Quote	25	3.6%	218,095
+Negotiation/Review	16	2.3%	1,186,544
+Discovery Meeting	8	1.2%	33,000
+Total	688		5,583,031
+TAKEAWAY We won 483 deals and lost 156. We win 75.6% of the deals that closed. 49 deals (7.1%) are still open.
+
+2025 pipeline by CRM status: Closed Lost 173, Won 92, Negotiation 30, Proposal 17, Discovery 6 (318 deals). 2026 has more rows because retainers carry one Closed Won deal per monthly invoice.
+
+Services offered: deals by service, with value
+SERVICE (FROM DEAL NAME)	DEALS	% OF DEALS	VALUE, AED (ALL STAGES)	% OF VALUE	WON	LOST	OPEN
+Social media (SMM)	216	31.4%	1,213,037	21.7%	207	6	3
+Branding & design	68	9.9%	1,017,285	18.2%	52	15	1
+Video & production	38	5.5%	765,705	13.7%	19	15	4
+Service not stated in deal name	58	8.4%	760,889	13.6%	33	19	6
+PR & influencer	41	6.0%	487,601	8.7%	17	19	5
+Events & activation	13	1.9%	373,444	6.7%	3	7	3
+Website & development	45	6.5%	314,362	5.6%	23	17	5
+Digital marketing (bundled DM)	44	6.4%	225,500	4.0%	2	36	6
+Paid ads & performance	80	11.6%	167,407	3.0%	72	6	2
+SEO / AEO / GEO	46	6.7%	128,866	2.3%	33	5	8
+Staffing & recruitment	30	4.4%	93,992	1.7%	18	10	2
+Print & packaging	7	1.0%	37,740	0.7%	4	0	3
+Strategy & consulting	2	0.3%	3,073	0.1%	0	1	1
+Total	688	100%	5,588,901	100%	483	156	49
+TAKEAWAY Social media (SMM) is the largest: 216 (31.4% of 688).
+Services converted: win rate, AED and accounts
+SERVICE	WON	LOST	WIN RATE	WON, AED	LOST, AED	ACCOUNTS SOLD	SHARE OF WON AED
+Social media (SMM)	207	6	97%	1,127,107	35,200	31	45.5%
+Branding & design	52	15	78%	331,529	677,562	14	13.4%
+Video & production	19	15	56%	52,605	111,800	12	2.1%
+Service not stated in deal name	33	19	63%	216,389	124,500	20	8.7%
+PR & influencer	17	19	47%	169,601	246,500	11	6.9%
+Events & activation	3	7	30%	133,400	92,000	3	5.4%
+Website & development	23	17	57%	138,488	145,378	14	5.6%
+Digital marketing (bundled DM)	2	36	5%	14,500	172,000	2	0.6%
+Paid ads & performance	72	6	92%	130,907	26,500	12	5.3%
+SEO / AEO / GEO	33	5	87%	85,564	8,500	6	3.5%
+Staffing & recruitment	18	10	64%	61,992	27,000	7	2.5%
+Print & packaging	4	0	100%	13,370	0	2	0.5%
+Strategy & consulting	0	1	0%	0	3,000	0	0.0%
+Total	483	156	76%	2,475,452	1,669,940		100%
+TAKEAWAY Social media (SMM) is the largest: 207 (42.9% of 483).
+
+"Accounts sold" counts distinct clients with at least one Closed Won deal in that service (2025 deck: services sold by account, 131 in total). Clients buying several services appear in several rows. Retainers carry one deal per monthly invoice, so deal counts are not comparable with 2025.
+
+Services converted, 2025 comparison (win rate)
+SERVICE	2025 CONVERSION	2026 WIN RATE (WON ÷ DECIDED)	2026 WON	2026 LOST
+Branding	44.0%	78%	52	15
+PR	40.0%	47%	17	19
+Video	34.4%	56%	19	15
+Paid ads	21.7%	92%	72	6
+Digital marketing (social)	21.5%	97%	207	6
+Events	14.3%	30%	3	7
+TAKEAWAY Best win rate: Digital marketing (social), 97% (207 won, 6 lost). Worst: Events, 30% (3 won, 7 lost). 2 of 6 services win less than half: PR, Events.
+
+Not like-for-like. 2026 Closed Won counts one deal per monthly retainer invoice, so social media and ads look near 100%. Branding, PR, Video and Events are the fairer comparison. See Win rates for industry and service detail.
+
+===== PAGE: sources =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Sources & clients
+
+Existing clients bring 92% of won value (AED 2,280,866). One lead source brings 80% (AED 1,982,413). CRM Closed Won: 483 deals, AED 2,475,451.62.
+
+Deal type
+DEAL TYPE	DEALS	WON, AED	SHARE
+Existing: Retainer	265	1,290,935.06	52.1%
+Existing: Upselling	178	989,930.66	40.0%
+New Business	40	194,585.90	7.9%
+Total	483	2,475,451.62	
+TAKEAWAY Existing clients bring 92.1% of won value (AED 2.28M from 443 deals). New business is AED 194,586 from 40 deals. A new-business deal averages AED 4,865. An existing-client deal averages AED 5,149.
+Lead source
+LEAD SOURCE	DEALS	WON, AED	SHARE
+Abdullah Reference	350	1,982,412.96	80.1%
+Fahad Reference	54	197,880.80	8.0%
+Commission Agent	34	126,407.86	5.1%
+Meta	32	72,000.00	2.9%
+Referral	11	51,750.00	2.1%
+Reference	2	45,000.00	1.8%
+Total	483	2,475,451.62	
+TAKEAWAY Abdullah Reference brings 80.1% of won value (AED 1.98M, 350 of 483 deals). The next two sources add 13.1%. The other 3 sources add 6.8%.
+
+Fahad tags clients for the 50% split in Closed Won attribution.
+
+Largest accounts
+ACCOUNT	DEALS	WON, AED	SHARE
+Crystal Bay Development	21	195,667.30	7.9%
+Zedor Development	34	192,776.17	7.8%
+Star Giga Establishment Limited	9	161,150.00	6.5%
+AGN Skyline Real Estate Development	12	146,422.50	5.9%
+Zimaya	10	131,200.00	5.3%
+Mashriq Elite	20	124,916.82	5.0%
+Dubai Data	19	117,134.00	4.7%
+NAR Watersports	28	106,507.86	4.3%
+Arabian Paws	25	99,192.61	4.0%
+Mirha Homes	26	99,154.80	4.0%
+Total, top 10	204	1,374,122.06	
+TAKEAWAY The top 5 accounts bring 33.4% of won value. The top 10 bring 55.5% (AED 1.37M). The biggest is Crystal Bay Development: 7.9%.
+33.4%
+held by the top 5 accounts, all Real Estate
+Open →
+55.5%
+held by the top 10 accounts
+Open →
+54
+accounts with a won deal
+Open →
+Service mix
+MAIN SERVICE TAG	DEALS	WON, AED	SHARE
+Social media management	214	1,165,969	47.1%
+PR	36	326,043	13.2%
+Videography	28	160,149	6.5%
+Ad management fees	74	151,675	6.1%
+Event management	3	133,400	5.4%
+Design	31	129,932	5.2%
+Printing & production	18	129,530	5.2%
+SEO	33	85,564	3.5%
+Website development	25	70,296	2.8%
+Personal profile management	10	50,095	2.0%
+Staff augmentation	5	42,300	1.7%
+Books back-entries (no service tag)	5	29,499	1.2%
+WhatsApp / other	1	1,000	0.0%
+Total	483	2,475,452	
+TAKEAWAY Social media management is 47.1% of won value (214 of 483 deals). The top 3 services make 66.7%. Event management has the highest value per deal: AED 44,467. The average is AED 5,125.
+
+Each deal counted once under its main CRM service tag, 1 Jan–15 Dec 2026. Full month-by-month table on the Revenue page.
+
+===== PAGE: crmleads =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+CRM leads
+
+184 leads were created in Zoho CRM in 2026. 52% came from Meta ads and 43% from Abdullah's references. 41 of them were bulk-loaded on 11 Sep.
+
+184
+leads created in CRM, 2026 (2025: 385)
+Open →
+13
+marked Prospect
+Open →
+12
+marked Dead or Lost
+Open →
+65
+with no status. 41 are the 11 Sep bulk load
+Open →
+Leads by month
+4
+Jan
+18
+Feb
+4
+Mar
+52
+Apr
+2
+May
+2
+Jun
+6
+Jul
+25
+Aug
+45
+Sep
+19
+Oct
+7
+Nov
+0
+Dec
+TAKEAWAY Apr had the most leads: 52. September shows 45, but 41 came from one bulk upload on 11 Sep. Without it we have 143 leads, and Apr is 36% of them.
+Leads by source
+SOURCE	LEADS	SHARE
+Meta (incl. Meta Ads)	96	52.2%
+Abdullah Reference	80	43.5%
+Fahad Reference	2	1.1%
+Google Ads	3	1.6%
+Website	2	1.1%
+Referral	1	0.5%
+Total	184	
+TAKEAWAY Meta (incl. Meta Ads) brings 52.2% of 184 leads. Abdullah Reference brings 43.5%. Together: 95.7%.
+Leads by status
+STATUS	LEADS	SHARE
+Lead	88	47.8%
+Prospect	13	7.1%
+Dead	11	6.0%
+Lost Lead	1	0.5%
+Not Contacted	6	3.3%
+Status blank	65	35.3%
+Total	184	
+TAKEAWAY Only 13 of 184 leads (7.1%) are Prospects. 153 (83.2%) are still "Lead" or have no status.
+Leads by industry
+INDUSTRY	LEADS	SHARE
+Real Estate	15	8.2%
+E-commerce	7	3.8%
+Consulting	5	2.7%
+Automotive	3	1.6%
+Restaurant / F&B	4	2.2%
+Travel & Tourism	2	1.1%
+Beauty	2	1.1%
+Apparel	1	0.5%
+Sports	1	0.5%
+Health	1	0.5%
+Events	1	0.5%
+Personal Care	1	0.5%
+Technology	1	0.5%
+Industry blank	140	76.1%
+Total	184	
+TAKEAWAY 140 of 184 leads (76.1%) have no industry. So we cannot see which industry gives the best leads. Of the 44 that have one, Real Estate has 15 (34%).
+Lead source to conversion, 2026 new-business deals
+LEAD SOURCE	LEADS CREATED	WON DEALS	WON, AED	LOST DEALS	LOST, AED	WIN RATE (BY DEAL)
+Abdullah Reference	80	29	129,686	47	311,578	38%
+Reference	–	2	45,000	7	591,000	22%
+Meta	96	2	9,000	20	107,000	9%
+Fahad Reference	2	5	6,900	16	79,000	24%
+Referral	1	2	4,000	2	35,000	50%
+Google Ads	3	0	0	1	0	0%
+Commission Agent	–	0	0	2	9,500	0%
+Inbound	–	0	0	2	6,500	0%
+TAKEAWAY Abdullah Reference is the largest: 29 (72.5% of 40).
+SOURCE GROUP	WON DEALS	WON, AED	LOST DEALS	LOST, AED	WIN RATE	2025 DECK (LEADS, CONVERTED)
+Relationship-led (Abdullah, Fahad, Referral, Reference)	38	185,586	72	1,016,578	35%	205 leads, 81 converted
+Paid media (Meta + Google)	2	9,000	21	107,000	9%	150 leads, 13 converted
+Commission agents	0	0	2	9,500	0%	34 leads, 8 converted
+TAKEAWAY Relationship-led (Abdullah, Fahad, Referral, Reference) is the largest: 38 (95.0% of 40).
+
+The 2025 deck counted converted leads. In 2026 no CRM lead is marked converted, so this table uses new-business deals decided in 2026 by the lead source on the deal. Existing-client deals are excluded. Leads and deals are different counts: do not divide one by the other.
+
+2025 reference: leads by industry and by reply type (last year's deck)
+INDUSTRY	2025 LEADS	SHARE
+Services (corporate / professional)	120	30.8%
+Real Estate / Construction	95	24.4%
+Technology / IT	47	12.1%
+Automotive	22	5.7%
+Apparel / Fashion	20	5.1%
+Hospitality	18	4.6%
+F&B	16	4.1%
+Healthcare	2	0.5%
+Education	1	0.3%
+Unspecified	80	20.6%
+Total	389	100%
+REPLY TYPE	2025 LEADS	SHARE
+Unresponsive (called, no response)	85	21.9%
+Low intent / drop-off	85	21.9%
+Exploratory	80	20.6%
+Price-sensitive	46	11.8%
+Location curious	32	8.2%
+Availability / timing queries	17	4.4%
+Information / details requests	14	3.6%
+Call-back / follow-up requests	13	3.3%
+Pricing / budget queries	11	2.8%
+Location-related queries	6	1.5%
+Total	389	100%
+
+The deck states 389 leads on both slides and 385 on its lead-source slide. The ten industry rows actually add to 421 (108.2% in total); the reply-type rows add to 389. 2026 has no reply-type field in CRM.
+
+Data gap: 140 leads (76%) have no industry and 65 have no status. Last year's report also split leads by reply type (callback, price query, unresponsive). CRM has no field for that in 2026. Adding a "Lead response" field in Zoho CRM would restore it.
+
+Source: Zoho CRM Leads module, records created 1 Jan to 15 Dec 2026. Lead conversion by source on closed deals is on Sources & clients.
+
+===== PAGE: funnel =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Funnel
+
+184 leads became 56 invoiced clients. Only 40 deals were new business wins, so growth depends on existing accounts.
+
+184
+leads
+Open →
+165
+quotations raised
+Open →
+40
+new-business deals won
+Open →
+56
+clients invoiced
+Open →
+Leads to clients
+STAGE	2025	2026
+Leads logged in CRM	385	184
+Prospects (lead status "Prospect")	–	13
+Quotations raised	218 (decks)	165
+New-business deals won	–	40
+Clients invoiced (2025: projects)	131	56
+TAKEAWAY Leads fell 52.2% from 2025. In 2026 we have 184 leads, 165 quotations and 40 new-business wins. Existing clients bring 92.1% of won value (AED 2.28M), so most revenue does not come from new leads.
+Where the open work sits
+CRM STAGE	DEALS	VALUE, AED
+Closed Won	483	2,475,452
+Closed Lost	156	1,669,940
+Proposal/Price Quote	25	218,095
+Negotiation/Review	16	1,186,544
+Discovery Meeting	8	33,000
+Total	688	5,583,031
+TAKEAWAY We won 483 deals and lost 156. We win 75.6% of the deals that closed. 49 deals (7.1%) are still open.
+Proposals: how many, and for which industry
+ITEM	2025 (DECK)	2026
+Pitch decks / proposals sent	218 (V1, V2 and final versions counted)	165 Zoho Books quotations; 72 became invoices, 92 are still drafts, 1 expired
+Value of quotations, AED incl. VAT	–	5,479,233
+Proposals at CRM stage Proposal/Price Quote	17 deals	25 deals, AED 218,095
+Asana tasks about proposals (Fahad)	–	272
+Service agreements signed	32	Not counted: no agreement register in CRM, Books or Asana
+NDAs executed	4	Not counted: same reason
+Quotations by industry, 2026
+INDUSTRY (CLIENT TAG)	QUOTATIONS	% OF QUOTATIONS	QUOTED, AED INCL. VAT	% OF VALUE	BECAME INVOICES	INVOICED QUOTE VALUE, AED	CONVERTED	STILL DRAFTS
+Real estate & development	88	53.3%	4,869,980	88.9%	30	576,327	34%	57
+Industry not classified	19	11.5%	139,938	2.6%	7	12,088	37%	12
+Professional services	16	9.7%	82,524	1.5%	12	39,780	75%	4
+F&B & FMCG	12	7.3%	36,540	0.7%	8	30,398	67%	4
+Technology & data	8	4.8%	197,662	3.6%	3	56,280	38%	5
+Events & media	7	4.2%	21,105	0.4%	3	5,670	43%	4
+Hospitality & leisure	5	3.0%	53,970	1.0%	3	40,950	60%	2
+Healthcare & clinics	5	3.0%	17,640	0.3%	5	17,640	100%	0
+Beauty & personal care	3	1.8%	49,901	0.9%	1	840	33%	2
+Retail & e-commerce	1	0.6%	6,300	0.1%	0	0	0%	1
+Packaging & industrial	1	0.6%	3,675	0.1%	0	0	0%	1
+Total	165	100%	5,479,233	100%	72	779,972	44%	92
+TAKEAWAY Real estate & development is the largest: 88 (53.3% of 165).
+
+Quotations are Zoho Books estimates. A "draft" estimate has not been accepted or invoiced. The 2025 deck did not split proposals by industry, so there is no 2025 column. Industry is the client's tag in this report.
+
+Proposals open in CRM now, by industry
+INDUSTRY	DEALS AT PROPOSAL/PRICE QUOTE	VALUE, AED	% OF VALUE
+Hospitality & leisure	1	70,000	32.1%
+Real estate & development	10	53,800	24.7%
+Industry not classified	2	41,000	18.8%
+Technology & data	6	39,222	18.0%
+Professional services	3	11,000	5.0%
+F&B & FMCG	1	3,000	1.4%
+Beauty & personal care	2	73	0.0%
+Total	25	218,095	100%
+TAKEAWAY Real estate & development is the largest: 10 (40.0% of 25).
+2025 proposals by service (deck estimate)
+SERVICE	SHARE OF PROPOSALS THAT INCLUDED IT, 2025
+Social media management	85%
+Ads management	70%
+Branding	45%
+PR	35%
+Web development	30%
+SEO	25%
+Production	20%
+
+The 2025 deck estimated these frequencies because one deck often holds several services. Zoho Books estimates do not carry a service tag in this data, so 2026 cannot be split the same way.
+
+The stages count different things: leads (CRM Leads), quotations (Zoho Books estimates), deals (CRM Deals) and clients (Books invoices). Do not divide one by another. 2025 figures: leads 385, pitch decks 218, project accounts 131 (last year's deck). Meeting counts are on Meetings.
+
+===== PAGE: meetings =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Meetings
+
+614 calendar events in 2026. 320 were internal. Client meetings are the rest, but most titles do not say what the meeting was for.
+
+By purpose
+PURPOSE	EVENTS	SHARE	2025
+Internal & team	320	52.1%	69
+Client meeting (purpose not in title)	173	28.2%	–
+Discovery & introduction	34	5.5%	103
+Presentation	21	3.4%	140
+Interview & recruitment	21	3.4%	70
+Brief & onboarding	14	2.3%	31
+Upselling & growth	10	1.6%	90
+Vendor & tool sessions	9	1.5%	15
+Agreement & commercial	6	1.0%	–
+Event	6	1.0%	6
+Total	614		524
+TAKEAWAY Internal meetings are 52.1% of 614 events (320). Only 85 (13.8%) are clear client meetings: discovery, presentation, brief, upselling, agreement. Another 173 client meetings have no purpose in the title.
+Mode of meetings
+MODE	ALL EVENTS	SHARE	CLIENT MEETINGS ONLY	SHARE
+Online (video call link)	563	91.7%	249	84.7%
+In person (location given)	23	3.7%	22	7.5%
+Not stated in the invite	28	4.6%	23	7.8%
+Total	614	100%	294	100%
+TAKEAWAY Online (video call link) is the largest: 563 (91.7% of 614).
+2025 (DECK)	MEETINGS	SHARE
+Online	388	73.9%
+Physical	137	26.1%
+Total	525	100%
+
+Read from each Google Calendar event: a Meet, Zoom or Teams link counts as online; a street address or place name counts as in person; events with neither are "not stated". "Client meetings only" excludes events classed Internal & team. The 2025 deck counted all 525 calendar meetings.
+
+By month and purpose
+MONTH	INTERNAL & TEAM	CLIENT MEETING (PURPOSE NOT IN TITLE)	DISCOVERY & INTRODUCTION	PRESENTATION	INTERVIEW & RECRUITMENT	BRIEF & ONBOARDING	UPSELLING & GROWTH	VENDOR & TOOL SESSIONS	AGREEMENT & COMMERCIAL	EVENT
+Jan	27	9	4	4	3	1	0	0	3	0
+Feb	6	26	3	4	1	2	0	0	0	1
+Mar	13	9	1	1	0	2	0	3	0	0
+Apr	15	32	11	5	0	1	0	2	1	0
+May	8	18	1	3	0	0	0	0	0	0
+Jun	8	8	2	0	10	4	0	0	0	0
+Jul	17	18	0	2	0	0	1	0	2	0
+Aug	25	17	2	0	4	1	1	0	0	3
+Sep	56	10	0	1	0	1	0	2	0	2
+Oct	60	11	1	0	1	0	2	1	0	0
+Nov	55	10	6	1	1	2	4	0	0	0
+Dec	30	5	3	0	1	0	2	1	0	0
+Total	320	173	34	21	21	14	10	9	6	6
+TAKEAWAY Internal meetings: 15 a month from Jan to Aug, 57 a month from Sep to Nov. That is 3.8 times more. Dec has 30 so far.
+One meeting count: 614 calendar events. Each event is placed by its title, or where the title does not say, by who was invited (attendees, organiser and invite text). 15 calendar entries with no attendees and no purpose, or that were not real meetings, were removed.
+
+Method: first keyword match in the event title: interview, upselling, internal / UAE Discussion / Daily Sales / AGM, presentation, discovery / introduction / demo, brief / onboarding, agreement, event. "Client x Mystic" with no purpose word is shown as its own line. Source: Google Calendar, 1 Jan to 15 Dec 2026.
+
+===== PAGE: plan =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Plan 2027 and decisions
+Problems and fixes
+PROBLEM	EVIDENCE	FIX
+Few new clients	40 wins, 97 new-business losses	Weekly new-business review; loss reason required
+Too few sources	80% (AED 1,982,413) from one lead source; top 5 hold a third	Grow commission agents (34 deals) and referrals
+Cold outreach does not convert	About 585 calls, 1 interested lead; 27% dead numbers	Check lists; log replies; start with warm segments
+Slow collection	AED 149K owed on 40 invoices	Automatic reminders; escalate at 30 days
+Untidy CRM	37 open deals past their dates; 11 with no amount	Monthly scrub; amount and date mandatory
+Ads not tracked	133 Meta leads in Ads Manager, 94 in CRM	Sync leads to CRM; monthly ads report
+TAKEAWAY 6 problems. The next table gives 8 targets to fix them.
+Proposed 2027 targets
+OBJECTIVE	2026	2027 TARGET
+New-business share of won value	7.9% · AED 194,586	15%
+New-business win rate, by account	25.2%	31%
+Top 5 accounts, share of won value	33.4% · AED 827,216	Below 30%
+Share from Abdullah Reference	80.1% · AED 1,982,413	Below 65%
+Money owed, incl. VAT	AED 149K	Below AED 100K
+Open deals past closing date	37 of 49	0 at each month end
+Open or lost deals with no amount	11 open, 31 lost	0
+Meta cost per lead	AED 85	AED 70 or lower
+TAKEAWAY 8 targets. Each starts from a 2026 number. 37 of 49 open deals (75.5%) are past their closing date.
+2027 revenue target: options
+Revenue AED 
+New-business share % 
+Avg deal AED 
+Win rate % 
+Per month AED 250,000 · new-business wins 8.1 · deals to decide 34
+OPTION	REVENUE	PER MONTH	WINS / MONTH	DEALS TO DECIDE / MONTH
+Flat to 2026	AED 2.43M	AED 203K	6.5	27
+Midpoint	AED 3.00M	AED 250K	8.1	34
+Back to 2025 level	AED 3.42M	AED 285K	9.2	39
+TAKEAWAY To match 2026 we need 6.5 wins and 27 closed deals a month. To match 2025 we need 9.2 and 39 (+41.5% wins, +44.4% closed deals).
+
+Click an option to load it into the calculator. Wins = revenue × new-business share ÷ 12 ÷ average deal. Deals to decide = wins ÷ win rate.
+
+2027 outreach plan
+CHANNEL	RULE
+Referrals	Ask each active client for 2 introductions a month
+Agents	One-page offer sheet; drop inactive agents every three months
+WhatsApp	Up to 600 warm, opted-in contacts a month; one offer, one reply button
+Email	Follow up on day 3 with non-repliers
+Phone	Day 7, repliers only; no cold calling from raw lists
+LinkedIn	Named real-estate marketers; stop after 90 days with no meeting
+AI offer (tentative)	Pilot with 3 retainer clients; AI-ready brand guidelines as the entry
+Meta ads	Fixed monthly budget; funnel report every 10 days
+Government tenders	Two qualified bids a month
+TAKEAWAY 9 rules for 2027. Two have a monthly limit: WhatsApp (up to 600 warm, opted-in contacts) and tenders (two qualified bids).
+Decisions needed
+Confirm the reporting basis: invoiced revenue, ex-VAT, one CRM deal per invoice. See Revenue
+Set the 2027 revenue target. Open calculator
+Set the 2027 new-business and ads budget. See ads results
+Approve, change or reject the targets above.
+Approve the CRM clean-up: NAR SMM, NAR SEO and Zedor SEO (suspected duplicates), the Mashriq and Sams back-entries, AA HMB SMM (AED 10,000, no invoice) and the Fempowerment repeats. Review the records
+Tenders: bid or pass on MBRAH before 22 Dec, and name the bid owner.
+Reforge GTM: do not sign now.
+What happened to the 2025 recommendations
+2025 RECOMMENDATION	WHAT THE 2026 DATA SHOWS	DIRECTION
+Grow the BD team in Dubai: dedicated cold calling, lead extraction, follow-ups	About 585 cold calls gave 1 interested lead. Team size and response times are not in this data.	No evidence of effect
+Event management: full-service execution	Event revenue AED 133,400 (2025: AED 84,000). 3 won and 7 lost event opportunities.	Up
+Recruitment services for SME and startup demand	Staff augmentation AED 42,300 from 5 deals. Staffing and recruitment opportunities: 18 won, 10 lost.	Started
+More SEO, Meta and Google Ads for Mystic itself	Meta leads 96 (2025: 95); Google Ads leads 3 (2025: 55). Meta ad spend AED 11.3K gave 133 leads. SEO revenue AED 85,564.	Meta flat, Google down
+Concept-led proposals and industry case studies	165 quotations raised. 4 Asana tasks on case studies. The bundled "DM" pitch won 5%.	Partly
+Diversify beyond Real Estate	Real Estate share 57.0% (AED 1,386,345), up from 54.7% (AED 1,871,290). All other industries: AED 1,047,518 (2025: AED 1,550,182).	Not achieved
+
+2025 recommendations are from slides 24 to 26 of last year's deck. "Direction" describes the movement in the numbers only.
+
+Automation and benchmark
+In place
+Zoho Books → CRM (each invoice creates a Closed Won deal); closed-lost outreach, five messages a day. Next: overdue-invoice reminders, flag open deals past closing date, Meta lead sync, monthly BD report from the same queries.
+Benchmark (AgencyAnalytics 2026, 494 agencies)
+Our 25.2% win rate by account compares with a 31–50% band held by 33% of agencies. 46% of our won accounts buy 3+ services vs 56% of clients. Self-reported survey; read with care.
+
+===== PAGE: winrate =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Win rates
+
+Which industries and services convert, across the whole department. Read from CRM opportunity names.
+
+Bundled "DM" pitch
+44 digital-marketing opportunities with no single service agreed: 2 won, 36 lost (5% win rate). Lead with one named service and widen later.
+Win rate by industry
+INDUSTRY	WON	LOST	WIN RATE	WON, AED	LOST, AED
+Real estate & development	250	73	77%	1,597,301	740,062
+Industry not stated in deal name	43	22	66%	103,000	153,018
+F&B & FMCG	44	19	70%	165,354	66,500
+Hospitality & leisure	51	8	86%	231,958	589,500
+Professional services	30	5	86%	94,200	29,000
+Beauty & personal care	25	6	81%	99,193	14,500
+Technology & data	22	0	100%	132,134	0
+Retail & e-commerce	5	7	42%	12,250	29,360
+Events & media	3	7	30%	5,400	9,000
+Automotive & rental	8	0	100%	32,900	0
+Fitness, facilities & services	1	3	25%	762	6,000
+Healthcare & clinics	1	3	25%	1,000	12,000
+Packaging & industrial	0	3	0%	0	21,000
+Total	483	156		2,475,452	1,669,940
+TAKEAWAY We win 75.6% of closed deals (483 won, 156 lost). Real estate & development gives 51.8% of wins (win rate 77%). 5 of 13 industries win less than half: 10 wins, 23 losses.
+Win rate by service
+SERVICE	WON	LOST	WIN RATE	WON, AED	LOST, AED
+Social media (SMM)	207	6	97%	1,127,107	35,200
+Paid ads & performance	72	6	92%	130,907	26,500
+Branding & design	52	15	78%	331,529	677,562
+Service not stated in deal name	33	19	63%	216,389	124,500
+Website & development	23	17	57%	138,488	145,378
+Digital marketing (bundled DM)	2	36	5%	14,500	172,000
+SEO / AEO / GEO	33	5	87%	85,564	8,500
+PR & influencer	17	19	47%	169,601	246,500
+Video & production	19	15	56%	52,605	111,800
+Staffing & recruitment	18	10	64%	61,992	27,000
+Events & activation	3	7	30%	133,400	92,000
+Print & packaging	4	0	100%	13,370	0
+Strategy & consulting	0	1	0%	0	3,000
+Total	483	156		2,475,452	1,669,940
+TAKEAWAY We win 75.6% of closed deals. Social media (SMM) gives 42.9% of wins (win rate 97%). Worst service with 10 or more closed deals: Digital marketing (bundled DM), 5% (2 won, 36 lost). Those 36 losses are 23.1% of all 156.
+
+Industry and service are read from the opportunity name; CRM has no clean field for either.
+
+===== PAGE: outreach =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+Outreach & ads
+
+Warm sources win work. Cold channels are still being built.
+
+What we ran
+CHANNEL	ACTIVITY	RESULT
+Cold calling	About 585 calls, 9 people	1 interested lead (GBH)
+Warm Meta leads (Fahad)	54 leads	19 reached meeting stage, 5 proposal stage
+Email and WhatsApp follow-up	235 emails, 76 WhatsApps	Replies not logged
+LinkedIn	41 messaged	2 potential, 1 meeting
+WhatsApp campaigns	3,741 processed	1,792 delivered, 12 replies
+Apollo email	Account set up	No campaigns run in 2026
+TAKEAWAY WhatsApp: 1,792 of 3,741 messages were delivered (47.9%). Only 12 people replied. Cold calling: about 585 calls gave 1 interested lead.
+
+Counts come from different sheets and are not added together.
+
+Cold calls by caller
+CALLER	CALLS	RESULT
+Yahya	264	158 not interested, 70 invalid number, 29 texted
+Rebecca	about 265	About 100 no answer, 92 dead numbers, 36 not interested
+Saad	32	15 not interested, 10 no answer
+Khadija	11	1 interested (GBH meeting, 4 May)
+Uswah, Anshruta, Wajiha, Adnan	12	Mostly no pick-up
+Total	About 585	
+TAKEAWAY Rebecca and Yahya made 529 of about 585 calls (90%). Only 1 lead was interested. It came from Khadija's 11 calls (GBH meeting, 4 May).
+27% of calls went to numbers that never connected. Warm Meta leads did far better: 54 leads gave 19 meetings and 5 proposals.
+Training, 2 Nov. A 30-second opening, a need-creating question, scripted answers to common objections, one call to action (a 20-minute meeting). Most logged calls came before it, so they are the baseline. From January every call is tagged with the script version. Training tasks in Asana
+WhatsApp campaigns (27 Jul–30 Sep)
+3,741
+messages processed
+Open →
+1,792
+delivered (47.9%)
+Open →
+1,210
+seen (67.5% of delivered)
+Open →
+12
+replies (0.67% of delivered)
+Open →
+Meta ads
+MONTH	SPEND, AED	LEADS	AED / LEAD
+January	1,642.87	8	205
+February	3,521.51	29	121
+April	1,456.42	52	28
+July	1,297.22	17	76
+August	2,639.28	22	120
+November	760.51	5	152
+Meta total	11,317.81	133	85
+TAKEAWAY We spent AED 11,317.81 and got 133 leads. That is AED 85 a lead. Cheapest month: April, AED 28 (52 leads). Dearest: January, AED 205. Ads ran in 6 of 12 months.
+
+Google Ads: AED 2,673.54, 60 clicks, 2 conversions, paused. Meta Ads Manager shows 133 leads; 94 are in CRM.
+
+Two clients came from 2026 ads: Hobbeeme (AED 21,000, Fahad) and Skyline IST (AED 5,000 in CRM, Abdullah). Return 2.3x on CRM, 2.1x on invoiced. Cost per client won: AED 5,659.
+Government tenders
+MBRAH Digital Campaign 2027 closes 22 Dec, 12:00. Sealed AED bid. Needs a paid eSupply licence (AED 6,941 year 1 incl. VAT). Decision: bid or pass, and who owns it.
+AI offer with Talha (exploratory)
+
+From the 12 Dec meeting with Talha, Abdullah, Fahad, Saad and Rebecca. No scope, price or terms agreed.
+
+OFFER	EXISTING CLIENTS	NEW CLIENTS
+Brand system (AI-ready guidelines)	Make current guidelines AI-ready: Star Giga, Zimaya, Zedor, Crystal Bay	Lead with branding, then website
+Content and social production	Pilot on social media retainers (47% of won value, AED 1,165,969)	Developers and hospitality
+AI training (8 weeks)	Marketing and learning heads at corporate clients	Enterprise and semi-government
+Agency workflow tools	Faster proposals, our biggest effort	Tenders, including MBRAH
+48-hour delivery (Abdullah)	Quick add-ons for retainer clients	Entry offer for new relationships
+TAKEAWAY 5 offers. Existing clients bring 92.1% of won value, so they are the bigger group to sell to.
+Why it fits
+92% of won value (AED 2,280,866) is existing clients, so they are the first buyers. Proposals are 24.8% of Fahad's tasks, so proposal tools target our biggest cost. The bundled "DM" pitch won only 5%: lead with one named service.
+Proposed approach (tentative)
+Pilot with 3 retainer clients first. Offer AI-ready brand guidelines as the low-cost entry. Pitch AI training to enterprise only after Talha's research arrives. No revenue or price estimated.
+Open: Talha sends the research document. Branding-system scope due within 48 hours of the next meeting (no owner yet). Pricing and partner terms not discussed.
+Outsourced outreach (Reforge GTM)
+7 Oct offer: USD 2,200 setup, about USD 2,626 a month plus 10% revenue share, no meetings guaranteed. Recommendation: do not sign now. No agreement signed.

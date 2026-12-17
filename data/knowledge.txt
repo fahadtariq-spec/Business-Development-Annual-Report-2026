@@ -20,12 +20,64 @@ Service mix	Covered	Services sold
 Lead source and conversion	Covered	CRM leads
 Conversion rate (win rate)	Covered	Win rates
 Average deal value	Added	This page
+New clients and lead conversion	Added	This page
 Quarterly view	Added	This page
 Receivables ageing	Added	This page
 Client concentration and repeat clients	Added	This page
 Upselling and cross-selling opportunities	Added	This page
 CRM data quality	Added	This page
 Sales cycle (days from created to closed)	Not reliable	Section at the bottom
+How many clients came in
+MEASURE	CLIENTS	INVOICED EX-VAT, AED	% OF 2026 REVENUE
+Clients invoiced in 2026 (Books)	56	2,433,864	100%
+Returning (also invoiced in 2025)	35	1,923,864	79.0%
+New (no 2025 invoice under the same name)	21	510,000	21.0%
+CRM new-business deals (Closed Won, 40 deals)	26 accounts	194,586	8.0%
+TAKEAWAY 21 clients were new in 2026 and invoiced AED 510,000, 21.0% of revenue. CRM tags only AED 194,586 (8.0%) as new business, and 5 of the 21 new clients have no New Business deal in CRM at all (Arabian Paws, Fatima Dantis, M3 Trading, Creek View, Yasmine Star cosmetic), together AED 249,450. The rest are tagged, but their CRM deals are much smaller than what Books invoiced (for example Dubai Data: CRM new-business AED 8,000 against AED 117,134 invoiced).
+NEW CLIENT (BOOKS NAME)	INVOICED 2026, EX-VAT, AED	INVOICES	FIRST INVOICE (MM-DD)	TAGGED NEW BUSINESS IN CRM
+Dubai Data	117,134	12	06-01	Yes
+Arabian Paws	99,193	12	08-03	No
+Fatima Dantis	62,657	12	01-29	No
+Eat Repeat (Smookha, Stories, Dr. Sheesha)	41,154	9	03-23	Yes
+M3 Trading L.L.C	41,100	6	05-13	No
+Creek View Facilities Management	31,500	7	05-31	No
+Hobbeeme	21,000	9	03-06	Yes
+Meals on Me	16,000	3	06-25	Yes
+Smart Home Surveyors	15,000	3	10-05	Yes
+Yasmine Star cosmetic L.L.C	15,000	2	02-06	No
+The Byron Bathers Restaurant FZE	13,500	1	11-23	Yes (different name in CRM)
+Just Chill (IFFCO)	10,700	4	05-07	Yes
+Integrity Accounting Services Llc	6,000	2	11-01	Yes
+Fempowerment Events	5,400	3	07-14	Yes
+Sams Restaurants & Cafe L.L.C	4,500	1	08-11	Yes (different name in CRM)
+Cld Mena Management Consultancy L.L.C	3,000	1	09-22	Yes (different name in CRM)
+Skyline IST	2,500	1	10-09	Yes
+International Foodstuffs Co. LLC	1,500	1	03-31	Yes (different name in CRM)
+A T H Accounting & Bookkeeping	1,400	2	10-22	Yes (different name in CRM)
+Ashraf Electronics	1,000	1	05-08	Yes
+ICAP - UAE Chapter	762	1	03-27	Yes (different name in CRM)
+Total, 21 new clients	510,000	93		
+
+"New" means the client has no Books invoice in 2025 (404 invoices checked) under the same name or a known alias. Two names may be one group: Just Chill (IFFCO) and International Foodstuffs Co. LLC; Byron Bathers is probably EatX and Sams Restaurants is Desi Downtown in CRM. Merging those would lower the count by about 3. Seven accounts CRM tags as New Business were already 2025 clients (Al Hamra, Mashriq Elite, NAR Watersports, Occucare ME, Toro Executive Advisors, Zedor Development, Zimaya).
+
+How many leads converted
+
+No CRM lead is marked Converted (0 of 184), so conversion was found by matching each lead's company to deals. 10 of 184 leads (5.4%) have a deal at all; 3 have a won deal, worth AED 9,000 (1.6% of leads). None of the 94 Meta and Meta Ads leads matches a deal by name, although CRM tags 2 won deals (AED 9,000) as Meta source.
+
+LEAD (COMPANY)	LEAD SOURCE	LEAD STATUS	DEAL OUTCOME	WON, AED	OTHER DEALS OF THE ACCOUNT, AED
+Pavilion	Abdullah Reference	Lead	Lost	0	5,000
+Tuanam Real Estate	Fahad Reference	Prospect	Lost	0	9,000
+NIA Law Firm	Abdullah Reference	Prospect	Won	1,000	5,000
+Skyline IST	Abdullah Reference	Prospect	Won	5,000	12,000
+IAS	Abdullah Reference	Not contacted	Won	3,000	0
+SLM Impex Computers	Abdullah Reference	(blank)	Lost	0	0
+Sayed Abu Majid	Reference	(blank)	Lost	0	0
+Devage Properties	Referral	(blank)	Lost	0	5,000
+Lulu Group	(blank)	(blank)	Open	0	0
+Consulate of the Republic of Rwanda	Abdullah Reference	(blank)	Open	0	0
+
+Name matching only; leads and deals are not linked in CRM. The last column is lost or open money on the same account. Fix: convert leads in Zoho CRM so the lead and its deal are linked.
+
 Quarter by quarter
 QUARTER	INVOICED EX-VAT (BOOKS), AED	INVOICES	AVERAGE INVOICE, AED	CRM WON DEALS	WON, AED	AVERAGE WON DEAL, AED	LOST DEALS	LOST, AED	WIN RATE	NEW-BUSINESS WINS	NEW-BUSINESS WON, AED
 Q1	853,329	108	7,901	132	853,329	6,465	51	363,000	72%	7	53,761

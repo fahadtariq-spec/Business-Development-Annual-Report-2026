@@ -1,3 +1,192 @@
+===== PAGE: metrics =====
+Part 1
+· Department report
+Business Development team: Fahad and Abdullah together
+More metrics
+
+The measures in the BD reporting brief that no other page showed, calculated from the same CRM and Books data as the rest of the report.
+
+Checklist: what the brief asks for and where it is
+MEASURE	STATUS	WHERE
+Leads	Covered	CRM leads
+Qualified leads (lead status)	Covered	CRM leads
+Meetings	Covered	Meetings
+Proposals	Covered	Funnel
+Active opportunities	Covered	Pipeline · Funnel
+Closed won / Closed lost	Covered	Services sold · Lost deals
+Revenue (invoiced, collected, closed-won)	Covered	Revenue
+Pipeline value	Covered; by service and close date added below	This page
+Service mix	Covered	Services sold
+Lead source and conversion	Covered	CRM leads
+Conversion rate (win rate)	Covered	Win rates
+Average deal value	Added	This page
+Quarterly view	Added	This page
+Receivables ageing	Added	This page
+Client concentration and repeat clients	Added	This page
+Upselling and cross-selling opportunities	Added	This page
+CRM data quality	Added	This page
+Sales cycle (days from created to closed)	Not reliable	Section at the bottom
+Quarter by quarter
+QUARTER	INVOICED EX-VAT (BOOKS), AED	INVOICES	AVERAGE INVOICE, AED	CRM WON DEALS	WON, AED	AVERAGE WON DEAL, AED	LOST DEALS	LOST, AED	WIN RATE	NEW-BUSINESS WINS	NEW-BUSINESS WON, AED
+Q1	853,329	108	7,901	132	853,329	6,465	51	363,000	72%	7	53,761
+Q2	555,930	93	5,978	117	556,122	4,753	52	882,300	69%	9	35,350
+Q3	576,045	102	5,648	135	580,741	4,302	39	339,762	78%	11	37,275
+Q4 (to 15 Dec)	448,560	78	5,751	99	485,260	4,902	14	84,878	88%	13	68,200
+Year	2,433,864	381	6,388	483	2,475,452	5,125	156	1,669,940	76%	40	194,586
+
+Books invoices by invoice date, ex-VAT, drafts excluded. CRM deals by close date. Win rate is won ÷ (won + lost). Q4 runs to 15 Dec.
+
+TAKEAWAY Invoiced revenue by quarter: Q1 AED 853,329, Q2 AED 555,930, Q3 AED 576,045, Q4 AED 448,560. The best quarter is Q1.
+Monthly deals
+MONTH (CRM CLOSE DATE)	WON DEALS	WON, AED	AVERAGE WON DEAL, AED	LOST DEALS	LOST, AED	WIN RATE	NEW-BUSINESS WINS	NEW-BUSINESS WON, AED
+Jan	55	349,023	6,346	24	231,500	70%	3	4,000
+Feb	43	346,641	8,061	19	60,000	69%	2	44,999
+Mar	34	157,664	4,637	8	71,500	81%	2	4,762
+Apr	33	121,287	3,675	11	57,000	75%	0	0
+May	48	210,858	4,393	11	615,500	81%	6	16,350
+Jun	36	223,977	6,222	30	209,800	55%	3	19,000
+Jul	34	138,344	4,069	10	89,262	77%	4	9,475
+Aug	48	245,091	5,106	18	99,500	73%	5	20,800
+Sep	53	197,306	3,723	11	151,000	83%	2	7,000
+Oct	45	255,432	5,676	8	63,018	85%	8	41,700
+Nov	32	154,091	4,815	5	15,500	86%	3	21,500
+Dec (to 15 Dec)	22	75,737	3,443	1	6,360	96%	2	5,000
+Year	483	2,475,452	5,125	156	1,669,940	76%	40	194,586
+Average deal value
+DEAL TYPE	WON DEALS	WON, AED	AVERAGE, AED	MEDIAN, AED	LARGEST, AED
+Existing: Retainer	265	1,290,935	4,871	4,500	10,500
+Existing: Upselling	178	989,931	5,561	2,119	66,250
+New Business	40	194,586	4,865	3,413	35,000
+All won deals	483	2,475,452	5,125	3,750	66,250
+By service
+SERVICE	WON DEALS	WON, AED	AVERAGE PER WON DEAL, AED
+Social media (SMM)	207	1,127,107	5,445
+Branding & design	52	331,529	6,376
+Service not stated in deal name	33	216,389	6,557
+PR & influencer	17	169,601	9,977
+Website & development	23	138,488	6,021
+Events & activation	3	133,400	44,467
+Paid ads & performance	72	130,907	1,818
+SEO / AEO / GEO	33	85,564	2,593
+Staffing & recruitment	18	61,992	3,444
+Video & production	19	52,605	2,769
+Digital marketing (bundled DM)	2	14,500	7,250
+Print & packaging	4	13,370	3,343
+All services	483	2,475,452	5,125
+
+Average = won AED ÷ won deals. The average is pulled down by many small ad-fee deals and monthly retainer lines; the median shows the typical deal.
+
+Won deals by size
+WON DEAL SIZE, AED	DEALS	% OF DEALS	WON, AED	% OF WON AED
+Under 1,000	48	9.9%	27,917	1.1%
+1,000 to 4,999	252	52.2%	701,912	28.4%
+5,000 to 9,999	150	31.1%	1,003,116	40.5%
+10,000 to 24,999	24	5.0%	307,118	12.4%
+25,000 to 49,999	5	1.0%	189,740	7.7%
+50,000 and above	4	0.8%	245,650	9.9%
+Total	483	100%	2,475,452	100%
+Receivables ageing
+DAYS PAST DUE (AT 15 DEC)	INVOICES	BALANCE, AED INCL. VAT	% OF UNPAID
+1 to 30 days	19	84,052	56.5%
+31 to 60 days	7	9,615	6.5%
+61 to 90 days	1	4,989	3.4%
+Over 90 days	13	50,103	33.7%
+Total unpaid, incl. VAT	40	148,759	100%
+Largest unpaid balances by client
+CLIENT	INVOICES	BALANCE, AED INCL. VAT	% OF UNPAID	OLDEST, DAYS PAST DUE
+Zedor Development	4	18,319	12.3%	43
+Orchid Living Real Estate	2	16,425	11.0%	290
+Dubai Data	3	11,526	7.7%	44
+Mirha Homes	4	10,824	7.3%	43
+Fatima Dantis	2	9,989	6.7%	76
+Arabian Paws	2	8,256	5.5%	12
+Crystal Bay Development	2	7,875	5.3%	40
+Mashriq Elite	1	7,875	5.3%	25
+
+Unpaid Books invoices at 15 Dec 2026 (snapshot: 40 invoices, AED 148,759 incl. VAT). CVF-07-2410 has since been paid, so the live figure is one invoice lower. Days past due = 15 Dec minus the invoice due date.
+
+Client base and concentration
+CONCENTRATION OF INVOICED REVENUE (BOOKS, EX-VAT)	AED	% OF TOTAL
+Top 1 client	195,667	8.0%
+Top 3 clients	544,593	22.4%
+Top 5 clients	822,216	33.8%
+Top 10 clients	1,366,063	56.1%
+Top 20 clients	1,958,687	80.5%
+All 56 clients	2,433,864	100%
+
+56 clients invoiced in 2026 (names merged by the alias list). Top 5 hold AED 822,216, 33.8% of AED 2,433,864. 16 clients were invoiced only once (AED 88,012).
+
+MONTHS WITH AT LEAST ONE INVOICE	CLIENTS	% OF CLIENTS	INVOICED, AED	% OF AED	AVERAGE PER CLIENT, AED
+1 month	16	28.6%	88,012	3.6%	5,501
+2 to 3 months	10	17.9%	137,950	5.7%	13,795
+4 to 6 months	9	16.1%	555,965	22.8%	61,774
+7 to 9 months	11	19.6%	700,978	28.8%	63,725
+10 to 12 months	10	17.9%	950,959	39.1%	95,096
+Total	56	100%	2,433,864	100%	43,462
+Upselling and cross-selling
+SERVICES BOUGHT (WON DEALS, 2026)	CLIENTS	% OF CLIENTS	WON, AED	% OF WON AED
+1 service	24	46.2%	332,916	13.4%
+2 services	9	17.3%	430,856	17.4%
+3 services	5	9.6%	352,701	14.2%
+4 or more	10	19.2%	1,340,979	54.2%
+Clients with a won deal	52	100%	2,475,452	100%
+CROSS-SELL RULE	CLIENTS WHO BOUGHT THE FIRST SERVICE	…AND ALSO BOUGHT THE SECOND	NOT YET SOLD THE SECOND	% NOT YET SOLD	WON AED IN FIRST SERVICE (THOSE CLIENTS)
+Social media → Paid ads	31	10	21	68%	610,857
+Social media → Video & production	31	7	24	77%	880,357
+Website → SEO	13	3	10	77%	77,320
+Branding → Website	14	7	7	50%	137,825
+Paid ads → Website (landing page)	12	8	4	33%	60,199
+Events → PR & influencer	3	2	1	33%	58,400
+Events → Video & production	3	2	1	33%	19,000
+
+Based on CRM won deals in 2026; the service is read from the deal name. "Not yet sold" means no won deal for the second service in 2026, not that the client was never offered it.
+
+LARGEST SOCIAL MEDIA CLIENTS WITHOUT PAID ADS	SOCIAL MEDIA WON, AED	SERVICES BOUGHT
+Eat Repeat (Smookha, Stories, Dr. Sheesha)	76,500	Social media (SMM)
+Butterfly	72,000	Social media (SMM), Staffing & recruitment
+Zimaya	58,500	Social media (SMM), Video & production, PR & influencer
+Avelon	50,000	Social media (SMM)
+Mbal	46,357	Social media (SMM), Digital marketing (bundled DM)
+Aa Hmb	40,000	Branding & design, Social media (SMM)
+Compliance 360	33,750	Social media (SMM), Staffing & recruitment, PR & influencer
+Iman Developer	31,500	Social media (SMM), PR & influencer
+Orchid Living Real Estate	27,000	Social media (SMM)
+AGN Skyline Real Estate Development	26,000	Social media (SMM), PR & influencer, Events & activation, Video & production, Staffing & recruitment
+CRM data quality
+CRM CHECK (688 DEALS)	DEALS	AMOUNT, AED	WHY IT MATTERS
+No deal owner	64	1,828,850	Owner is how credit is split
+No amount	43	0	Cannot be counted in value or averages
+No deal type	19	166,659	This report counts them as New Business by default
+No lead source	0	0	Falls out of source reporting
+Open, close date already passed	37	1,357,417	Pipeline value is overstated
+Closed Lost with no reason	28	196,880	No learning from lost deals
+Open pipeline detail
+OPEN PIPELINE BY SERVICE	OPEN DEALS	VALUE, AED	% OF VALUE
+Video & production	4	601,300	41.8%
+Service not stated in deal name	8	425,000	29.6%
+Events & activation	3	148,044	10.3%
+PR & influencer	4	65,000	4.5%
+Social media (SMM)	3	50,730	3.5%
+Digital marketing (bundled DM)	6	39,000	2.7%
+SEO / AEO / GEO	8	34,802	2.4%
+Website & development	5	30,496	2.1%
+Print & packaging	2	20,000	1.4%
+Paid ads & performance	2	10,000	0.7%
+Branding & design	1	8,194	0.6%
+Staffing & recruitment	2	5,000	0.3%
+Strategy & consulting	1	73	0.0%
+Total open	49	1,437,639	100%
+Open pipeline by close date
+CLOSE DATE	OPEN DEALS	VALUE, AED	% OF VALUE
+Closing date already passed	37	1,357,417	94.4%
+Closes Dec 2026	12	80,222	5.6%
+Closes in 2027	0	0	0.0%
+No close date	0	0	0.0%
+Total open	49	1,437,639	100%
+Sales cycle
+
+Not shown as a number. CRM's created date is unreliable for this: of the 33 Closed Won deals typed New Business in CRM (the report's 40 also counts deals with no type), 17 have a close date earlier than the date the record was created (deals were entered after the fact). The remaining 16 show a median of 14 days (average 41.1, longest 231), and 6 of them closed within a week. That is too few and too mixed to quote as the sales cycle. A reliable cycle needs the first-meeting date on the deal at the time it is created.
+
 ===== PAGE: overview =====
 Part 1
 · Department report

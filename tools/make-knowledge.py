@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 html = root / 'public' / 'index.html'
 if not html.exists(): sys.exit('run node build.js first')
-TABS = "overview vs25 cover revenue industry services sources crmleads funnel meetings plan winrate outreach".split()
+TABS = "metrics overview vs25 cover revenue industry services sources crmleads funnel meetings plan winrate outreach".split()
 FORBID = [r'PKR\s*300', r'0\.01327', r'SD=8000', r'[Cc]ommission rate', r'[Ss]alary', r'password', r'passcode', r'(?<!\d)\+?\d{2,3}[ -]?\d{2}[ -]?\d{3}[ -]?\d{4}(?!\d)']
 out = []
 with sync_playwright() as p:

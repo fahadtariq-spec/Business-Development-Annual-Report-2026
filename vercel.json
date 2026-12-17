@@ -3,9 +3,6 @@
   "outputDirectory": "public",
   "functions": {
     "api/*.js": {
-      "maxDuration": 30
-    },
-    "api/ask.js": {
       "maxDuration": 60,
       "includeFiles": "data/**"
     }
